@@ -75,6 +75,14 @@ Pendant le calcul, « Arrêter » et « Passer » remplacent le bouton « Géné
 
 La lecture dure environ 4,5 s à ×1, la vitesse par défaut. Les réglages ×0,5, ×2 et ×4 donnent environ 9 s, 2,25 s et 1,13 s. Un changement de vitesse conserve la position de lecture et le tirage en cours. La préférence de mouvement réduit raccourcit la lecture et supprime les transferts spatiaux.
 
+### Comparer la grille aux tirages passés
+
+Une fois la grille complète, y compris après « Passer », proposer sous les sept valeurs un volet replié intitulé « Comparer aux N tirages ». Lire `N` et la période couverte dans `data/euromillions.json`. Avec l’archive du 24 novembre 2026, le libellé est « Comparer aux 711 tirages ». Refermer le volet au début d’une nouvelle génération ou au changement de méthode.
+
+- **Résultat historique.** Indiquer sur combien de tirages la grille aurait atteint l’un des 13 rangs de gain EuroMillions. Compter les correspondances entre numéros et entre étoiles dans leurs ensembles respectifs, quel que soit leur ordre. Compter chaque tirage une seule fois. Afficher le meilleur rang atteint, la date du tirage et les valeurs communes en surbrillance. À rang égal, montrer le tirage le plus récent. Si aucun rang n’a été atteint, l’indiquer explicitement.
+- **Fréquences observées.** Pour chacun des cinq numéros et chacune des deux étoiles, afficher le nombre de tirages où la valeur est apparue, le total et le pourcentage. Exemple pour l’archive ci-dessus : le 37 est apparu dans 79 tirages sur 711 (11,1 %). À côté, indiquer la probabilité théorique d’apparition au prochain tirage, soit 10 % pour un numéro et environ 16,7 % pour une étoile.
+- **Probabilité de la grille complète.** Afficher dans le volet « 5 numéros et 2 étoiles au prochain tirage · 1 chance sur 139 838 160 ». Cette valeur est commune à toutes les grilles et aux huit méthodes. L’historique sert uniquement à la comparaison après génération.
+
 ## 5. Méthodes de calcul
 
 ### A. Divide & Conquer — partition récursive (méthode par défaut)
@@ -117,6 +125,7 @@ Valeur de départ : 512 simulations ; animation par lots de 32 ou 64, en regroup
 
 - Nuage discret de points simulant les échantillons, ou histogramme de 50 barres.
 - Compteur 0 / 512 puis accumulation progressive des fréquences.
+- La ligne « Occurrences attendues » utilise la même échelle que les barres. Après chaque lot de `n` grilles traitées au total, la ligne se situe à `n × 5 / 50` pour les numéros et à `n × 2 / 12` pour les étoiles. À 512 grilles, ces repères valent respectivement 51,2 et environ 85,3 occurrences par valeur.
 - Mettre en évidence la grille tirée uniformément à la fin.
 - Révéler ses cinq numéros, puis ses deux étoiles, vers le panneau résultat.
 
@@ -371,6 +380,9 @@ Le lecteur expose `start(makeTrace, reduced)`, `setSpeed(speed)`, `cancel()`, `s
 - [x] P9 — Cinq méthodes et visualisations supplémentaires. Sélection des huit méthodes dans un menu déroulant avec chevron.
 - [x] P10 — Menu personnalisé, état à droite et bouton de génération centré dans le pied de la simulation. Quatre vitesses réglables en cours de lecture.
 
+- [x] P11 — Ajouter le volet de comparaison historique, les fréquences des sept valeurs et la probabilité théorique de la grille complète.
+- [x] P12 — Ajouter le repère théorique aux histogrammes Monte Carlo et l’actualiser à chaque lot.
+
 ## 12. Tests et critères d’acceptation
 
 ### Fonctionnels
@@ -396,6 +408,13 @@ Le lecteur expose `start(makeTrace, reduced)`, `setSpeed(speed)`, `cancel()`, `s
 - [x] Pour chaque méthode, exécuter par exemple 10 000 grilles avec RNG injecté pour vérifier les bornes, doublons et fréquences marginales. Une fréquence moyenne attendue est 10 % par numéro et 1/6 par étoile. Les tests statistiques restent diagnostiques, non une preuve d’uniformité ; éviter des seuils CI instables.
 - [x] Tester le lecteur avec faux timers : annulation, skip, double clic, démontage, changement rapide de méthode et Strict Mode.
 
+### Comparaison historique et repères théoriques
+
+- [x] Après lecture complète ou « Passer », le volet s’ouvre au clavier et présente la même analyse pour une même grille. Une nouvelle génération efface la comparaison précédente.
+- [x] Sur une petite archive de test, vérifier les 13 rangs, un tirage hors rang, les ex æquo et l’absence de gain. Permuter l’ordre des numéros ou des étoiles conserve les résultats.
+- [x] Ajouter un tirage à l’archive de test et vérifier que le libellé, la période, les compteurs et les fréquences s’actualisent. La probabilité théorique de la grille complète reste identique.
+- [x] Vérifier la position du repère Monte Carlo à mi-parcours puis au dernier lot, pour les numéros et les étoiles. La grille révélée est celle prévue par la trace.
+
 ### Qualité
 
 - [x] Aucune erreur TypeScript, lint ou console ; build valide.
@@ -406,6 +425,7 @@ Le lecteur expose `start(makeTrace, reduced)`, `setSpeed(speed)`, `cancel()`, `s
 
 ## 13. Références
 
+- [Règlement EuroMillions FDJ — tableau des 13 rangs et probabilités](https://cdn-media.fdj.fr/static/contrib/files/pdf/2025-03-reglement-euromillions.pdf)
 - Inspiration : https://algorithm-visualizer.org/
 - Motion pour React : https://motion.dev/docs/react
 - VisuAlgo : https://visualgo.net/en
@@ -416,3 +436,5 @@ Le lecteur expose `start(makeTrace, reduced)`, `setSpeed(speed)`, `cancel()`, `s
 La page d’accueil intègre les huit visualisations, le menu déroulant, les commandes de vitesse et le panneau de résultats. Le moteur de sélection est indépendant du rendu.
 
 La dernière validation a couvert les 20 tests automatisés, le lint et le build de production (`npm test`, `npm run lint`, `npm run build`). Les vérifications dans le navigateur ont porté sur le menu au clavier, le changement de vitesse en cours de lecture et la disposition à six largeurs de 320 à 1 920 px.
+
+La validation de P11 et P12 a couvert 23 tests automatisés, le lint et le build de production. Dans Edge, le volet a été testé au clavier après une lecture normale et après « Passer ». Le repère Monte Carlo et l’affichage à 320 px ont aussi été vérifiés.

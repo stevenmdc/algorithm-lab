@@ -6,7 +6,7 @@ import {
   Layers2,
 } from "lucide-react";
 import { motion } from "motion/react";
-import { pools, type MethodId } from "../algorithms/types";
+import { pools, quotas, type MethodId } from "../algorithms/types";
 import { simulations } from "../algorithms/monte-carlo";
 import { format } from "./format";
 import {
@@ -207,12 +207,16 @@ function ShuffleVisualizer(props: Props) {
   );
 }
 
+const occurrences = new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 1 });
+
 function MonteVisualizer({ state, id, reduced, speed }: Props) {
   const counts =
     state.pool === "numbers"
       ? state.batch?.numberCounts
       : state.batch?.starCounts;
-  const max = Math.max(1, ...(counts ?? []));
+  const processed = state.batch?.processed ?? 0;
+  const expected = (processed * quotas[state.pool]) / pools[state.pool].length;
+  const max = Math.max(1, expected, ...(counts ?? []));
   return (
     <>
       <section className="plot simulation-plot">
@@ -222,7 +226,7 @@ function MonteVisualizer({ state, id, reduced, speed }: Props) {
           </span>
         </div>
         <div className="simulation-count">
-          <strong>{state.batch?.processed ?? 0}</strong>
+          <strong>{processed}</strong>
           <span> / {simulations}</span>
           <small>grilles simulées</small>
         </div>
@@ -247,12 +251,22 @@ function MonteVisualizer({ state, id, reduced, speed }: Props) {
               />
             </div>
           ))}
+          <motion.div
+            className="histogram-reference"
+            aria-hidden="true"
+            initial={false}
+            animate={{ bottom: `${(expected / max) * 100}%` }}
+            transition={{ duration: reduced ? 0 : 0.12 / speed }}
+          />
         </div>
         <div className="axis">
           <span>01</span>
           <span>{state.pool === "numbers" ? "25" : "06"}</span>
           <span>{pools[state.pool].length}</span>
         </div>
+        <p className="histogram-key">
+          Occurrences attendues par valeur · {occurrences.format(expected)}
+        </p>
       </section>
     </>
   );

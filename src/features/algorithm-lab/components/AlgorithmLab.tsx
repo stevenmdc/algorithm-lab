@@ -22,6 +22,7 @@ import { useEffect, useId, useState, useSyncExternalStore } from "react";
 import { cryptoRandom } from "../algorithms/random";
 import { methods } from "../algorithms/registry";
 import { type MethodId } from "../algorithms/types";
+import type { HistoricalDraw } from "../history";
 import {
   createPlayer,
   playbackSpeeds,
@@ -59,7 +60,11 @@ function stepDescription(state: Playback, method: MethodId) {
     : "Extraction des numéros";
 }
 
-export function AlgorithmLab() {
+export function AlgorithmLab({
+  history,
+}: {
+  history: readonly HistoricalDraw[];
+}) {
   const id = useId();
   const reduced = !!useReducedMotion();
   const [active, setActive] = useState<MethodId>("divide-conquer");
@@ -240,6 +245,8 @@ export function AlgorithmLab() {
                 </div>
                 <ResultPanel
                   key={state.session}
+                  method={active}
+                  history={history}
                   state={state}
                   id={id}
                   reduced={reduced}

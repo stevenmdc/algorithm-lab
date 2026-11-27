@@ -11373,5 +11373,1175 @@
     ],
     "deadlineDate": "2026-06-30",
     "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26030",
+    "date": "2026-04-14",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      2,
+      4,
+      28,
+      44
+    ],
+    "stars": [
+      5,
+      12
+    ],
+    "deadlineDate": "2026-07-14",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "26031",
+    "date": "2026-04-17",
+    "day": "FRIDAY",
+    "numbers": [
+      22,
+      23,
+      28,
+      41,
+      47
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2026-07-17",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "26032",
+    "date": "2026-04-21",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      16,
+      29,
+      40,
+      47
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2026-07-21",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "26033",
+    "date": "2026-04-24",
+    "day": "FRIDAY",
+    "numbers": [
+      25,
+      26,
+      30,
+      40,
+      45
+    ],
+    "stars": [
+      1,
+      5
+    ],
+    "deadlineDate": "2026-07-24",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26034",
+    "date": "2026-04-28",
+    "day": "TUESDAY",
+    "numbers": [
+      26,
+      29,
+      41,
+      46,
+      47
+    ],
+    "stars": [
+      8,
+      9
+    ],
+    "deadlineDate": "2026-07-28",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26035",
+    "date": "2026-05-01",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      9,
+      42,
+      46,
+      47
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2026-07-31",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26036",
+    "date": "2026-05-05",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      4,
+      8,
+      20,
+      31
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2026-08-04",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26037",
+    "date": "2026-05-08",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      17,
+      19,
+      34,
+      37
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2026-08-07",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "26038",
+    "date": "2026-05-12",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      26,
+      32,
+      35,
+      36
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2026-08-11",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26039",
+    "date": "2026-05-15",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      10,
+      38,
+      41,
+      43
+    ],
+    "stars": [
+      2,
+      9
+    ],
+    "deadlineDate": "2026-08-14",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "26040",
+    "date": "2026-05-19",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      12,
+      20,
+      38,
+      45
+    ],
+    "stars": [
+      2,
+      5
+    ],
+    "deadlineDate": "2026-08-18",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "26041",
+    "date": "2026-05-22",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      22,
+      26,
+      31,
+      37
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2026-08-21",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "26042",
+    "date": "2026-05-26",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      23,
+      25,
+      35,
+      37
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2026-08-25",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "26043",
+    "date": "2026-05-29",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      14,
+      18,
+      31,
+      35
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2026-08-28",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "26044",
+    "date": "2026-06-02",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      9,
+      17,
+      18,
+      42
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2026-09-01",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "26045",
+    "date": "2026-06-05",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      6,
+      16,
+      17,
+      49
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2026-09-04",
+    "cycleDrawNumber": 13
+  },
+  {
+    "drawId": "26046",
+    "date": "2026-06-09",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      7,
+      23,
+      44,
+      46
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2026-09-08",
+    "cycleDrawNumber": 14
+  },
+  {
+    "drawId": "26047",
+    "date": "2026-06-12",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      7,
+      14,
+      22,
+      23
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2026-09-11",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26048",
+    "date": "2026-06-16",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      25,
+      31,
+      37,
+      45
+    ],
+    "stars": [
+      4,
+      9
+    ],
+    "deadlineDate": "2026-09-15",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26049",
+    "date": "2026-06-19",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      34,
+      39,
+      41,
+      42
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2026-09-18",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26050",
+    "date": "2026-06-23",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      33,
+      36,
+      45,
+      46
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2026-09-22",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26051",
+    "date": "2026-06-26",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      16,
+      26,
+      34,
+      35
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2026-09-25",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "26052",
+    "date": "2026-06-30",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      8,
+      37,
+      44,
+      48
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2026-09-29",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26053",
+    "date": "2026-07-03",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      12,
+      17,
+      25,
+      39
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2026-10-02",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "26054",
+    "date": "2026-07-07",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      29,
+      33,
+      45,
+      47
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2026-10-06",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26055",
+    "date": "2026-07-10",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      14,
+      28,
+      33,
+      48
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2026-10-09",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26056",
+    "date": "2026-07-14",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      19,
+      37,
+      42,
+      47
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2026-10-13",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26057",
+    "date": "2026-07-17",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      21,
+      23,
+      34,
+      40
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2026-10-16",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26058",
+    "date": "2026-07-21",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      3,
+      8,
+      28,
+      39
+    ],
+    "stars": [
+      2,
+      11
+    ],
+    "deadlineDate": "2026-10-20",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "26059",
+    "date": "2026-07-24",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      10,
+      30,
+      36,
+      47
+    ],
+    "stars": [
+      1,
+      4
+    ],
+    "deadlineDate": "2026-10-23",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26060",
+    "date": "2026-07-28",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      7,
+      24,
+      30,
+      49
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2026-10-27",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "26061",
+    "date": "2026-07-31",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      24,
+      25,
+      31,
+      45
+    ],
+    "stars": [
+      4,
+      5
+    ],
+    "deadlineDate": "2026-10-30",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "26062",
+    "date": "2026-08-04",
+    "day": "TUESDAY",
+    "numbers": [
+      25,
+      30,
+      34,
+      46,
+      50
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2026-11-03",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "26063",
+    "date": "2026-08-07",
+    "day": "FRIDAY",
+    "numbers": [
+      26,
+      29,
+      35,
+      38,
+      47
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2026-11-06",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "26064",
+    "date": "2026-08-11",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      11,
+      17,
+      46,
+      48
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2026-11-10",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26065",
+    "date": "2026-08-14",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      29,
+      39,
+      48,
+      49
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2026-11-13",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26066",
+    "date": "2026-08-18",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      9,
+      38,
+      40,
+      50
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2026-11-17",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26067",
+    "date": "2026-08-21",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      14,
+      15,
+      19,
+      45
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2026-11-20",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26068",
+    "date": "2026-08-25",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      16,
+      30,
+      47,
+      48
+    ],
+    "stars": [
+      4,
+      9
+    ],
+    "deadlineDate": "2026-11-24",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "26069",
+    "date": "2026-08-28",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      14,
+      28,
+      42,
+      45
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2026-11-27",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26070",
+    "date": "2026-09-01",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      10,
+      23,
+      37,
+      47
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2026-12-01",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "26071",
+    "date": "2026-09-04",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      12,
+      19,
+      27,
+      46
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2026-12-04",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "26072",
+    "date": "2026-09-08",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      17,
+      33,
+      35,
+      39
+    ],
+    "stars": [
+      7,
+      12
+    ],
+    "deadlineDate": "2026-12-08",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "26073",
+    "date": "2026-09-11",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      7,
+      15,
+      39,
+      50
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2026-12-11",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "26074",
+    "date": "2026-09-15",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      16,
+      18,
+      22,
+      28
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2026-12-15",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26075",
+    "date": "2026-09-18",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      17,
+      25,
+      30,
+      44
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2026-12-18",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26076",
+    "date": "2026-09-22",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      14,
+      16,
+      44,
+      50
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2026-12-22",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26077",
+    "date": "2026-09-25",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      12,
+      15,
+      38,
+      49
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2026-12-25",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26078",
+    "date": "2026-09-29",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      7,
+      12,
+      31,
+      44
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2026-12-29",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26079",
+    "date": "2026-10-02",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      8,
+      10,
+      22,
+      35
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2027-01-01",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26080",
+    "date": "2026-10-06",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      22,
+      32,
+      41,
+      48
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2027-01-05",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26081",
+    "date": "2026-10-09",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      20,
+      24,
+      31,
+      45
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2027-01-08",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26082",
+    "date": "2026-10-13",
+    "day": "TUESDAY",
+    "numbers": [
+      21,
+      23,
+      39,
+      44,
+      49
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2027-01-12",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26083",
+    "date": "2026-10-16",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      15,
+      16,
+      22,
+      35
+    ],
+    "stars": [
+      4,
+      6
+    ],
+    "deadlineDate": "2027-01-15",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26084",
+    "date": "2026-10-20",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      15,
+      16,
+      37,
+      43
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2027-01-19",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "26085",
+    "date": "2026-10-23",
+    "day": "FRIDAY",
+    "numbers": [
+      24,
+      33,
+      35,
+      44,
+      47
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2027-01-22",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26086",
+    "date": "2026-10-27",
+    "day": "TUESDAY",
+    "numbers": [
+      21,
+      30,
+      32,
+      42,
+      48
+    ],
+    "stars": [
+      3,
+      6
+    ],
+    "deadlineDate": "2027-01-26",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "26087",
+    "date": "2026-10-30",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      12,
+      14,
+      17,
+      37
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2027-01-29",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "26088",
+    "date": "2026-11-03",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      23,
+      38,
+      39,
+      48
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2027-02-02",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "26089",
+    "date": "2026-11-06",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      13,
+      37,
+      47,
+      49
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2027-02-05",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "26090",
+    "date": "2026-11-10",
+    "day": "TUESDAY",
+    "numbers": [
+      15,
+      18,
+      31,
+      37,
+      41
+    ],
+    "stars": [
+      1,
+      5
+    ],
+    "deadlineDate": "2027-02-09",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "26091",
+    "date": "2026-11-13",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      27,
+      32,
+      41,
+      45
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2027-02-12",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26092",
+    "date": "2026-11-17",
+    "day": "TUESDAY",
+    "numbers": [
+      35,
+      37,
+      38,
+      46,
+      48
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2027-02-16",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26093",
+    "date": "2026-11-20",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      21,
+      24,
+      36,
+      49
+    ],
+    "stars": [
+      1,
+      8
+    ],
+    "deadlineDate": "2027-02-19",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26094",
+    "date": "2026-11-24",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      5,
+      37,
+      44,
+      49
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2027-02-23",
+    "cycleDrawNumber": 4
   }
 ]

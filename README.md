@@ -16,6 +16,8 @@ Le bouton **Générer une grille** lance une trace de 4,5 secondes. **Passer l�
 
 ## Architecture
 
+Chaque grille terminée est ajoutée à `data/results.json` avec son horodatage, sa méthode, ses numéros et ses étoiles. « Passer l’animation » enregistre aussi la grille. Le fichier est écrit par le serveur Node.js et nécessite un dossier `data` accessible en écriture sur un disque persistant. Lancer une seule instance du serveur par fichier.
+
 La route `src/app/page.tsx` charge le composant interactif. Sous `src/features/algorithm-lab/`, les algorithmes produisent des traces avec un générateur injecté. En production, la source utilise Web Crypto avec rejet du biais de modulo. Le lecteur de `player.ts` applique les événements et gère l’annulation. Les composants React et Motion affichent les états successifs.
 
 ## Vérification
