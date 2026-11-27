@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Algorithm Lab
 
-## Getting Started
+Ce laboratoire interactif permet de suivre la construction d’une grille EuroMillions, de la première partition ou simulation jusqu’à l’extraction des cinq numéros et des deux étoiles.
 
-First, run the development server:
+## Lancer le projet
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Avec Node.js 24 et npm, exécuter `npm ci`, puis `npm run dev`. Le laboratoire est accessible sur la [page d’accueil locale](http://localhost:3000).
+
+## Explorer les méthodes
+
+- **Divide & Conquer** divise les candidats en deux groupes et suit une branche avec une probabilité proportionnelle à sa taille.
+- **Shuffle** échange deux positions à chaque étape d’un Fisher–Yates partiel.
+- **Monte Carlo** construit 512 grilles, affiche les fréquences par lots de 64 et révèle une grille choisie indépendamment de ces fréquences.
+
+Le bouton **Générer une grille** lance une trace de 4,5 secondes. **Passer l’animation** révèle la grille déjà calculée. **Arrêter** ou changer d’onglet efface la session. La grille terminée reste disponible à la copie. Les flèches, Début et Fin parcourent les onglets. La préférence système de mouvement réduit accélère la lecture et supprime les transferts spatiaux.
+
+## Architecture
+
+La route `src/app/page.tsx` charge le composant interactif. Sous `src/features/algorithm-lab/`, les algorithmes produisent des traces avec un générateur injecté. En production, la source utilise Web Crypto avec rejet du biais de modulo. Le lecteur de `player.ts` applique les événements et gère l’annulation. Les composants React et Motion affichent les états successifs.
+
+## Vérification
+
+```sh
+npm test
+npm run typecheck
+npm run lint
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Les tests énumèrent les possibilités sur de petits pools, contrôlent les histogrammes et exercent chaque méthode sur 10 000 grilles reproductibles. Les tests du lecteur couvrent les sessions interrompues, le double démarrage, la révélation immédiate et les erreurs du générateur.

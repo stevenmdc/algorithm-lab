@@ -1,0 +1,262 @@
+"use client";
+
+import {
+  Check,
+  ChevronRight,
+  Gauge,
+  Info,
+  Layers,
+  Play,
+  SkipForward,
+  Square,
+  Terminal,
+} from "lucide-react";
+import {
+  AnimatePresence,
+  LayoutGroup,
+  MotionConfig,
+  motion,
+  useReducedMotion,
+} from "motion/react";
+import { useEffect, useId, useState, useSyncExternalStore } from "react";
+import { cryptoRandom } from "../algorithms/random";
+import { methods } from "../algorithms/registry";
+import { type MethodId } from "../algorithms/types";
+import {
+  createPlayer,
+  playbackSpeeds,
+  type Playback,
+  type PlaybackSpeed,
+} from "../player";
+import { AlgorithmSelect } from "./AlgorithmSelect";
+import { ResultPanel } from "./ResultPanel";
+import { visualizers } from "./Visualizers";
+
+const statuses = {
+  idle: "En attente",
+  running: "En cours",
+  completed: "Terminé",
+  cancelled: "Arrêté",
+  error: "Erreur",
+};
+
+function stepDescription(state: Playback, method: MethodId) {
+  if (state.status === "completed") return "Grille générée";
+  if (state.status === "cancelled") return "Simulation arrêtée";
+  if (state.status === "error") return "Tirage indisponible. Réessayez.";
+  if (state.status === "idle") return "Prêt à générer";
+  if (method === "monte-carlo" && (state.batch?.processed ?? 0) < 512)
+    return "Simulation des grilles";
+  if (state.path.length) {
+    const sizes = [
+      state.order.length,
+      ...state.path.map((split) => split[split.chosen].length),
+    ];
+    return sizes.join(" → ");
+  }
+  return state.pool === "stars"
+    ? "Extraction des étoiles"
+    : "Extraction des numéros";
+}
+
+export function AlgorithmLab() {
+  const id = useId();
+  const reduced = !!useReducedMotion();
+  const [active, setActive] = useState<MethodId>("divide-conquer");
+  const [speed, setSpeed] = useState<PlaybackSpeed>(1);
+  const [player] = useState(createPlayer);
+  const state = useSyncExternalStore(
+    player.subscribe,
+    player.getSnapshot,
+    player.getSnapshot,
+  );
+  useEffect(() => player.dispose, [player]);
+  const method = methods.find((item) => item.id === active)!;
+  const Visualizer = visualizers[active];
+  const running = state.status === "running";
+  const complete = state.status === "completed";
+  const statusText = stepDescription(state, active);
+  function select(next: MethodId) {
+    if (next === active) return;
+    player.reset();
+    setActive(next);
+  }
+  const announcement = complete
+    ? `Grille générée. Numéros ${state.result.numbers.join(", ")}. Étoiles ${state.result.stars.join(", ")}.`
+    : running
+      ? state.pool === "stars"
+        ? "Extraction des étoiles"
+        : "Simulation démarrée"
+      : statusText;
+
+  return (
+    <MotionConfig reducedMotion="user">
+      <LayoutGroup id={id}>
+        <header className="masthead">
+          <div className="mast-inner">
+            <div className="brand">
+              <span className="brand-symbol">
+                <Layers aria-hidden="true" />
+              </span>
+              Algorithm Lab
+            </div>
+            <div className="header-meta">
+              <span className="header-dot" /> EuroMillions <i />{" "}
+              <span>5 + 2</span>
+            </div>
+          </div>
+        </header>
+        <main className="workspace">
+          <div className="stage">
+            <div className="stage-bar">
+              <AlgorithmSelect
+                active={active}
+                onChange={select}
+                panelId={`${id}-panel`}
+              />
+              <span className={`state-tag ${state.status}`}>
+                <b />
+                {statuses[state.status]}
+              </span>
+            </div>
+            <section
+              id={`${id}-panel`}
+              aria-label={method.label}
+              aria-describedby={`${id}-description`}
+            >
+              <p id={`${id}-description`} className="sr-only">
+                {method.description}
+              </p>
+              <div className="visual-frame">
+                <AnimatePresence initial={false} mode="wait">
+                  <motion.div
+                    className="visuals"
+                    key={active}
+                    initial={{ opacity: 0, y: reduced ? 0 : 5 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: reduced ? 0 : 0.12 }}
+                  >
+                    <Visualizer
+                      state={state}
+                      id={id}
+                      reduced={reduced}
+                      speed={speed}
+                    />
+                  </motion.div>
+                </AnimatePresence>
+              </div>
+              <div className="legend" aria-hidden="true">
+                <span>
+                  <i />
+                  Disponible
+                </span>
+                <span>
+                  <i />
+                  Actif
+                </span>
+                <span>
+                  <i />
+                  Extrait
+                </span>
+              </div>
+              <div className="stage-bottom">
+                <div className="progress-block">
+                  <div className="progress-title">
+                    <span>
+                      <Terminal size={15} /> Progression
+                    </span>
+                    <small>{state.progress} %</small>
+                  </div>
+                  <div
+                    role="progressbar"
+                    aria-label="Progression du calcul"
+                    aria-valuemin={0}
+                    aria-valuemax={100}
+                    aria-valuenow={state.progress}
+                    className="progress-track"
+                  >
+                    <i
+                      style={{
+                        transform: `scaleX(${state.progress / 100})`,
+                        transitionDuration: `${0.12 / speed}s`,
+                      }}
+                    />
+                  </div>
+                  <div className="step">
+                    {complete ? <Check /> : <ChevronRight />}
+                    {statusText}
+                  </div>
+                </div>
+                <div className="controls">
+                  <div className="run-actions">
+                    {running ? (
+                      <>
+                        <button className="generate" onClick={player.cancel}>
+                          <Square size={14} /> Arrêter
+                        </button>
+                        <button
+                          className="skip"
+                          onClick={player.skip}
+                          aria-label="Passer l’animation"
+                        >
+                          <SkipForward size={14} /> Passer
+                        </button>
+                      </>
+                    ) : (
+                      <button
+                        className="generate"
+                        onClick={() =>
+                          player.start(
+                            () => method.run(cryptoRandom()),
+                            reduced,
+                          )
+                        }
+                      >
+                        <Play fill="currentColor" size={15} /> Générer une
+                        grille
+                      </button>
+                    )}
+                  </div>
+                  <fieldset className="speed-picker">
+                    <legend className="sr-only">Vitesse de lecture</legend>
+                    <Gauge size={15} aria-hidden="true" />
+                    {playbackSpeeds.map((rate) => (
+                      <label key={rate}>
+                        <input
+                          className="sr-only"
+                          type="radio"
+                          name={`${id}-speed`}
+                          checked={speed === rate}
+                          onChange={() => {
+                            setSpeed(rate);
+                            player.setSpeed(rate);
+                          }}
+                        />
+                        <span>×{rate === 0.5 ? "0,5" : rate}</span>
+                      </label>
+                    ))}
+                  </fieldset>
+                </div>
+                <ResultPanel
+                  key={state.session}
+                  state={state}
+                  id={id}
+                  reduced={reduced}
+                  speed={speed}
+                />
+              </div>
+            </section>
+          </div>
+          <p className="note">
+            <Info size={13} />
+            Sélection aléatoire, sans avantage prédictif.
+          </p>
+          <div role="status" aria-live="polite" className="sr-only">
+            {announcement}
+          </div>
+        </main>
+      </LayoutGroup>
+    </MotionConfig>
+  );
+}

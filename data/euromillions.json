@@ -1,0 +1,11377 @@
+[
+  {
+    "drawId": "20200010",
+    "date": "2020-02-04",
+    "day": "TUESDAY",
+    "numbers": [
+      21,
+      23,
+      33,
+      35,
+      47
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2020-04-05"
+  },
+  {
+    "drawId": "20200011",
+    "date": "2020-02-07",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      15,
+      17,
+      25,
+      40
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2020-04-08"
+  },
+  {
+    "drawId": "20200012",
+    "date": "2020-02-11",
+    "day": "TUESDAY",
+    "numbers": [
+      24,
+      26,
+      32,
+      43,
+      46
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2020-04-12"
+  },
+  {
+    "drawId": "20200013",
+    "date": "2020-02-14",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      20,
+      35,
+      41,
+      49
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2020-04-15"
+  },
+  {
+    "drawId": "20200014",
+    "date": "2020-02-18",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      32,
+      34,
+      38,
+      47
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2020-04-19"
+  },
+  {
+    "drawId": "20200015",
+    "date": "2020-02-21",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      23,
+      30,
+      32,
+      45
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2020-04-22"
+  },
+  {
+    "drawId": "20200016",
+    "date": "2020-02-25",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      4,
+      18,
+      27,
+      42
+    ],
+    "stars": [
+      4,
+      6
+    ],
+    "deadlineDate": "2020-04-26"
+  },
+  {
+    "drawId": "20200017",
+    "date": "2020-02-28",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      11,
+      20,
+      22,
+      23
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2020-04-29"
+  },
+  {
+    "drawId": "20200018",
+    "date": "2020-03-03",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      14,
+      27,
+      44,
+      45
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2020-05-03"
+  },
+  {
+    "drawId": "20200019",
+    "date": "2020-03-06",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      38,
+      43,
+      45,
+      46
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2020-05-06"
+  },
+  {
+    "drawId": "20200020",
+    "date": "2020-03-10",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      23,
+      30,
+      37,
+      43
+    ],
+    "stars": [
+      5,
+      12
+    ],
+    "deadlineDate": "2020-05-10"
+  },
+  {
+    "drawId": "20200021",
+    "date": "2020-03-13",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      11,
+      21,
+      27,
+      36
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2020-05-13"
+  },
+  {
+    "drawId": "20200022",
+    "date": "2020-03-17",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      7,
+      8,
+      16,
+      20
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2020-05-17"
+  },
+  {
+    "drawId": "20200023",
+    "date": "2020-03-20",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      9,
+      20,
+      34,
+      40
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2020-05-20"
+  },
+  {
+    "drawId": "20200024",
+    "date": "2020-03-24",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      12,
+      26,
+      30,
+      33
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2020-05-24"
+  },
+  {
+    "drawId": "20200025",
+    "date": "2020-03-27",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      14,
+      27,
+      41,
+      46
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2020-05-27"
+  },
+  {
+    "drawId": "20200026",
+    "date": "2020-03-31",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      17,
+      24,
+      30,
+      36
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2020-05-31"
+  },
+  {
+    "drawId": "20200027",
+    "date": "2020-04-03",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      19,
+      34,
+      46,
+      50
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2020-06-03"
+  },
+  {
+    "drawId": "20200028",
+    "date": "2020-04-07",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      5,
+      14,
+      33,
+      48
+    ],
+    "stars": [
+      7,
+      12
+    ],
+    "deadlineDate": "2020-06-07"
+  },
+  {
+    "drawId": "20200029",
+    "date": "2020-04-10",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      10,
+      17,
+      33,
+      39
+    ],
+    "stars": [
+      1,
+      4
+    ],
+    "deadlineDate": "2020-08-09"
+  },
+  {
+    "drawId": "20200030",
+    "date": "2020-04-14",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      29,
+      34,
+      35,
+      40
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2020-08-13"
+  },
+  {
+    "drawId": "20200031",
+    "date": "2020-04-17",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      28,
+      32,
+      37,
+      45
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2020-08-16"
+  },
+  {
+    "drawId": "20200032",
+    "date": "2020-04-21",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      11,
+      14,
+      23,
+      28
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2020-08-20"
+  },
+  {
+    "drawId": "20200033",
+    "date": "2020-04-24",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      5,
+      19,
+      21,
+      28
+    ],
+    "stars": [
+      4,
+      7
+    ],
+    "deadlineDate": "2020-08-23"
+  },
+  {
+    "drawId": "20200034",
+    "date": "2020-04-28",
+    "day": "TUESDAY",
+    "numbers": [
+      15,
+      23,
+      26,
+      28,
+      32
+    ],
+    "stars": [
+      1,
+      5
+    ],
+    "deadlineDate": "2020-08-27"
+  },
+  {
+    "drawId": "20200035",
+    "date": "2020-05-01",
+    "day": "FRIDAY",
+    "numbers": [
+      19,
+      20,
+      38,
+      45,
+      47
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2020-08-30"
+  },
+  {
+    "drawId": "20200036",
+    "date": "2020-05-05",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      10,
+      22,
+      27,
+      41
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2020-09-03"
+  },
+  {
+    "drawId": "20200037",
+    "date": "2020-05-08",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      25,
+      32,
+      33,
+      38
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2020-09-06"
+  },
+  {
+    "drawId": "20200038",
+    "date": "2020-05-12",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      16,
+      29,
+      37,
+      39
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2020-09-10"
+  },
+  {
+    "drawId": "20200039",
+    "date": "2020-05-15",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      23,
+      32,
+      34,
+      39
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2020-08-14"
+  },
+  {
+    "drawId": "20200040",
+    "date": "2020-05-19",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      25,
+      32,
+      37,
+      43
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2020-08-18"
+  },
+  {
+    "drawId": "20200041",
+    "date": "2020-05-22",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      18,
+      22,
+      27,
+      32
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2020-08-21"
+  },
+  {
+    "drawId": "20200042",
+    "date": "2020-05-26",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      9,
+      14,
+      21,
+      27
+    ],
+    "stars": [
+      4,
+      6
+    ],
+    "deadlineDate": "2020-08-25"
+  },
+  {
+    "drawId": "20200043",
+    "date": "2020-05-29",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      8,
+      11,
+      19,
+      46
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2020-08-28"
+  },
+  {
+    "drawId": "20200044",
+    "date": "2020-06-02",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      12,
+      22,
+      26,
+      49
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2020-09-01"
+  },
+  {
+    "drawId": "20200045",
+    "date": "2020-06-05",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      11,
+      17,
+      24,
+      37
+    ],
+    "stars": [
+      3,
+      6
+    ],
+    "deadlineDate": "2020-09-04"
+  },
+  {
+    "drawId": "20200046",
+    "date": "2020-06-09",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      15,
+      27,
+      36,
+      46
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2020-09-08"
+  },
+  {
+    "drawId": "20200047",
+    "date": "2020-06-12",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      24,
+      39,
+      45,
+      46
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2020-09-11"
+  },
+  {
+    "drawId": "20200048",
+    "date": "2020-06-16",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      9,
+      11,
+      17,
+      39
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2020-09-15"
+  },
+  {
+    "drawId": "20200049",
+    "date": "2020-06-19",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      14,
+      19,
+      24,
+      43
+    ],
+    "stars": [
+      3,
+      11
+    ],
+    "deadlineDate": "2020-09-18"
+  },
+  {
+    "drawId": "20200050",
+    "date": "2020-06-23",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      12,
+      19,
+      46,
+      49
+    ],
+    "stars": [
+      1,
+      8
+    ],
+    "deadlineDate": "2020-09-22"
+  },
+  {
+    "drawId": "20200051",
+    "date": "2020-06-26",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      10,
+      12,
+      21,
+      26
+    ],
+    "stars": [
+      5,
+      11
+    ],
+    "deadlineDate": "2020-09-25"
+  },
+  {
+    "drawId": "20200052",
+    "date": "2020-06-30",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      6,
+      11,
+      28,
+      42
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2020-09-29"
+  },
+  {
+    "drawId": "20200053",
+    "date": "2020-07-03",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      16,
+      27,
+      37,
+      39
+    ],
+    "stars": [
+      3,
+      6
+    ],
+    "deadlineDate": "2020-10-02"
+  },
+  {
+    "drawId": "20200054",
+    "date": "2020-07-07",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      16,
+      23,
+      33,
+      41
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2020-10-06"
+  },
+  {
+    "drawId": "20200055",
+    "date": "2020-07-10",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      17,
+      23,
+      30,
+      38
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2020-10-09"
+  },
+  {
+    "drawId": "20200056",
+    "date": "2020-07-14",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      22,
+      30,
+      37,
+      47
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2020-10-13"
+  },
+  {
+    "drawId": "20200057",
+    "date": "2020-07-17",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      15,
+      27,
+      41,
+      43
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2020-10-16"
+  },
+  {
+    "drawId": "20200058",
+    "date": "2020-07-21",
+    "day": "TUESDAY",
+    "numbers": [
+      14,
+      15,
+      24,
+      29,
+      42
+    ],
+    "stars": [
+      2,
+      4
+    ],
+    "deadlineDate": "2020-10-20"
+  },
+  {
+    "drawId": "20200059",
+    "date": "2020-07-24",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      9,
+      27,
+      28,
+      50
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2020-10-23"
+  },
+  {
+    "drawId": "20200060",
+    "date": "2020-07-28",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      13,
+      15,
+      17,
+      34
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2020-10-27"
+  },
+  {
+    "drawId": "20200061",
+    "date": "2020-07-31",
+    "day": "FRIDAY",
+    "numbers": [
+      21,
+      24,
+      30,
+      46,
+      49
+    ],
+    "stars": [
+      2,
+      5
+    ],
+    "deadlineDate": "2020-10-30"
+  },
+  {
+    "drawId": "20200062",
+    "date": "2020-08-04",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      2,
+      5,
+      15,
+      42
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2020-11-03"
+  },
+  {
+    "drawId": "20200063",
+    "date": "2020-08-07",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      20,
+      21,
+      36,
+      41
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2020-11-06"
+  },
+  {
+    "drawId": "20200064",
+    "date": "2020-08-11",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      13,
+      14,
+      42,
+      50
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2020-11-10"
+  },
+  {
+    "drawId": "20200065",
+    "date": "2020-08-14",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      10,
+      19,
+      42,
+      49
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2020-11-13"
+  },
+  {
+    "drawId": "20200066",
+    "date": "2020-08-18",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      12,
+      17,
+      34,
+      42
+    ],
+    "stars": [
+      5,
+      12
+    ],
+    "deadlineDate": "2020-11-17"
+  },
+  {
+    "drawId": "20200067",
+    "date": "2020-08-21",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      15,
+      35,
+      44,
+      50
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2020-11-20"
+  },
+  {
+    "drawId": "20200068",
+    "date": "2020-08-25",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      18,
+      30,
+      37,
+      39
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2020-11-24"
+  },
+  {
+    "drawId": "20200069",
+    "date": "2020-08-28",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      12,
+      16,
+      17,
+      31
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2020-11-27"
+  },
+  {
+    "drawId": "20200070",
+    "date": "2020-09-01",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      8,
+      10,
+      33,
+      46
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2020-11-01"
+  },
+  {
+    "drawId": "20200071",
+    "date": "2020-09-04",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      22,
+      29,
+      40,
+      43
+    ],
+    "stars": [
+      4,
+      7
+    ],
+    "deadlineDate": "2020-11-04"
+  },
+  {
+    "drawId": "20200072",
+    "date": "2020-09-08",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      9,
+      31,
+      35,
+      41
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2020-11-08"
+  },
+  {
+    "drawId": "20200073",
+    "date": "2020-09-11",
+    "day": "FRIDAY",
+    "numbers": [
+      34,
+      38,
+      42,
+      43,
+      45
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2020-11-11"
+  },
+  {
+    "drawId": "20200074",
+    "date": "2020-09-15",
+    "day": "TUESDAY",
+    "numbers": [
+      16,
+      20,
+      25,
+      30,
+      38
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2020-11-15"
+  },
+  {
+    "drawId": "20200075",
+    "date": "2020-09-18",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      10,
+      19,
+      25,
+      45
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2020-11-18"
+  },
+  {
+    "drawId": "20200076",
+    "date": "2020-09-22",
+    "day": "TUESDAY",
+    "numbers": [
+      16,
+      25,
+      28,
+      39,
+      40
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2020-11-22"
+  },
+  {
+    "drawId": "20200077",
+    "date": "2020-09-25",
+    "day": "FRIDAY",
+    "numbers": [
+      19,
+      23,
+      34,
+      37,
+      45
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2020-11-25"
+  },
+  {
+    "drawId": "20200078",
+    "date": "2020-09-29",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      14,
+      16,
+      41,
+      44
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2020-11-29"
+  },
+  {
+    "drawId": "20200079",
+    "date": "2020-10-02",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      12,
+      15,
+      40,
+      45
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2020-12-02"
+  },
+  {
+    "drawId": "20200080",
+    "date": "2020-10-06",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      21,
+      36,
+      41,
+      47
+    ],
+    "stars": [
+      9,
+      11
+    ],
+    "deadlineDate": "2020-12-06"
+  },
+  {
+    "drawId": "20200081",
+    "date": "2020-10-09",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      15,
+      35,
+      41,
+      50
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2020-12-09"
+  },
+  {
+    "drawId": "20200082",
+    "date": "2020-10-13",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      14,
+      38,
+      41,
+      46
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2020-12-13"
+  },
+  {
+    "drawId": "20200083",
+    "date": "2020-10-16",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      33,
+      38,
+      40,
+      50
+    ],
+    "stars": [
+      3,
+      6
+    ],
+    "deadlineDate": "2020-12-16"
+  },
+  {
+    "drawId": "20200084",
+    "date": "2020-10-20",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      6,
+      15,
+      37,
+      42
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2020-12-20"
+  },
+  {
+    "drawId": "20200085",
+    "date": "2020-10-23",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      15,
+      19,
+      21,
+      23
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2020-12-23"
+  },
+  {
+    "drawId": "20200086",
+    "date": "2020-10-27",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      15,
+      28,
+      32,
+      44
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2020-12-27"
+  },
+  {
+    "drawId": "20200087",
+    "date": "2020-10-30",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      16,
+      20,
+      21,
+      28
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2020-12-30"
+  },
+  {
+    "drawId": "20200088",
+    "date": "2020-11-03",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      7,
+      18,
+      20,
+      30
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2021-01-03"
+  },
+  {
+    "drawId": "20200089",
+    "date": "2020-11-06",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      12,
+      37,
+      40,
+      50
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2021-01-06"
+  },
+  {
+    "drawId": "20200090",
+    "date": "2020-11-10",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      19,
+      29,
+      32,
+      38
+    ],
+    "stars": [
+      5,
+      12
+    ],
+    "deadlineDate": "2021-01-10"
+  },
+  {
+    "drawId": "20200091",
+    "date": "2020-11-13",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      5,
+      17,
+      28,
+      31
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2021-01-13"
+  },
+  {
+    "drawId": "20200092",
+    "date": "2020-11-17",
+    "day": "TUESDAY",
+    "numbers": [
+      16,
+      19,
+      25,
+      30,
+      44
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2021-01-17"
+  },
+  {
+    "drawId": "20200093",
+    "date": "2020-11-20",
+    "day": "FRIDAY",
+    "numbers": [
+      28,
+      29,
+      39,
+      48,
+      50
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2021-01-20"
+  },
+  {
+    "drawId": "20200094",
+    "date": "2020-11-24",
+    "day": "TUESDAY",
+    "numbers": [
+      25,
+      33,
+      38,
+      42,
+      50
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2021-03-25"
+  },
+  {
+    "drawId": "20200095",
+    "date": "2020-11-27",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      5,
+      8,
+      14,
+      16
+    ],
+    "stars": [
+      8,
+      9
+    ],
+    "deadlineDate": "2021-03-28"
+  },
+  {
+    "drawId": "20200096",
+    "date": "2020-12-01",
+    "day": "TUESDAY",
+    "numbers": [
+      14,
+      20,
+      29,
+      47,
+      49
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2021-04-01"
+  },
+  {
+    "drawId": "20200097",
+    "date": "2020-12-04",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      20,
+      27,
+      34,
+      38
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2021-04-04"
+  },
+  {
+    "drawId": "20200098",
+    "date": "2020-12-08",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      4,
+      21,
+      24,
+      46
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2021-04-08"
+  },
+  {
+    "drawId": "20200099",
+    "date": "2020-12-11",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      9,
+      13,
+      24,
+      41
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2021-04-11"
+  },
+  {
+    "drawId": "20200100",
+    "date": "2020-12-15",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      13,
+      21,
+      29,
+      35
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2021-04-15"
+  },
+  {
+    "drawId": "20200101",
+    "date": "2020-12-18",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      3,
+      13,
+      17,
+      21
+    ],
+    "stars": [
+      7,
+      8
+    ],
+    "deadlineDate": "2021-04-18"
+  },
+  {
+    "drawId": "20200102",
+    "date": "2020-12-22",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      10,
+      16,
+      42,
+      50
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2021-04-22"
+  },
+  {
+    "drawId": "20200103",
+    "date": "2020-12-25",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      21,
+      27,
+      30,
+      32
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2021-04-25"
+  },
+  {
+    "drawId": "20200104",
+    "date": "2020-12-29",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      32,
+      39,
+      40,
+      45
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2021-04-29"
+  },
+  {
+    "drawId": "20211001",
+    "date": "2021-01-01",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      28,
+      32,
+      44,
+      48
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2021-04-02"
+  },
+  {
+    "drawId": "20211002",
+    "date": "2021-01-05",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      34,
+      37,
+      38,
+      42
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2021-04-06"
+  },
+  {
+    "drawId": "20211003",
+    "date": "2021-01-08",
+    "day": "FRIDAY",
+    "numbers": [
+      18,
+      23,
+      37,
+      41,
+      42
+    ],
+    "stars": [
+      4,
+      6
+    ],
+    "deadlineDate": "2021-04-09"
+  },
+  {
+    "drawId": "20211004",
+    "date": "2021-01-12",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      10,
+      18,
+      34,
+      35
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2021-04-13"
+  },
+  {
+    "drawId": "20211005",
+    "date": "2021-01-15",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      10,
+      27,
+      38,
+      40
+    ],
+    "stars": [
+      3,
+      11
+    ],
+    "deadlineDate": "2021-04-16"
+  },
+  {
+    "drawId": "20211006",
+    "date": "2021-01-19",
+    "day": "TUESDAY",
+    "numbers": [
+      25,
+      27,
+      31,
+      35,
+      43
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2021-04-20"
+  },
+  {
+    "drawId": "20211007",
+    "date": "2021-01-22",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      16,
+      42,
+      44,
+      47
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2021-04-23"
+  },
+  {
+    "drawId": "20211008",
+    "date": "2021-01-26",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      7,
+      25,
+      37,
+      40
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2021-04-27"
+  },
+  {
+    "drawId": "20211009",
+    "date": "2021-01-29",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      5,
+      27,
+      36,
+      42
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2021-04-30"
+  },
+  {
+    "drawId": "20211010",
+    "date": "2021-02-02",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      20,
+      35,
+      38,
+      48
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2021-05-04"
+  },
+  {
+    "drawId": "20211011",
+    "date": "2021-02-05",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      19,
+      37,
+      44,
+      45
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2021-05-07"
+  },
+  {
+    "drawId": "20211012",
+    "date": "2021-02-09",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      10,
+      24,
+      31,
+      37
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2021-05-11"
+  },
+  {
+    "drawId": "20211013",
+    "date": "2021-02-12",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      23,
+      30,
+      32,
+      36
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2021-05-14"
+  },
+  {
+    "drawId": "20211014",
+    "date": "2021-02-16",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      9,
+      25,
+      29,
+      30
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2021-05-18"
+  },
+  {
+    "drawId": "20211015",
+    "date": "2021-02-19",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      12,
+      25,
+      46,
+      48
+    ],
+    "stars": [
+      7,
+      12
+    ],
+    "deadlineDate": "2021-05-21"
+  },
+  {
+    "drawId": "20211016",
+    "date": "2021-02-23",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      18,
+      30,
+      39,
+      45
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2021-05-25"
+  },
+  {
+    "drawId": "20211017",
+    "date": "2021-02-26",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      12,
+      22,
+      29,
+      33
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2021-05-28"
+  },
+  {
+    "drawId": "20211018",
+    "date": "2021-03-02",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      19,
+      24,
+      26,
+      49
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2021-06-01"
+  },
+  {
+    "drawId": "20211019",
+    "date": "2021-03-05",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      5,
+      39,
+      46,
+      48
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2021-06-04"
+  },
+  {
+    "drawId": "20211020",
+    "date": "2021-03-09",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      16,
+      21,
+      32,
+      33
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2021-06-08"
+  },
+  {
+    "drawId": "20211021",
+    "date": "2021-03-12",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      6,
+      9,
+      11,
+      44
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2021-06-11"
+  },
+  {
+    "drawId": "20211022",
+    "date": "2021-03-16",
+    "day": "TUESDAY",
+    "numbers": [
+      23,
+      25,
+      32,
+      35,
+      47
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2021-06-15"
+  },
+  {
+    "drawId": "20211023",
+    "date": "2021-03-19",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      9,
+      35,
+      43,
+      44
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2021-06-18"
+  },
+  {
+    "drawId": "20211024",
+    "date": "2021-03-23",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      26,
+      29,
+      36,
+      49
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2021-06-22"
+  },
+  {
+    "drawId": "20211025",
+    "date": "2021-03-26",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      12,
+      37,
+      49,
+      50
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2021-06-25"
+  },
+  {
+    "drawId": "20211026",
+    "date": "2021-03-30",
+    "day": "TUESDAY",
+    "numbers": [
+      24,
+      27,
+      28,
+      29,
+      42
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2021-06-29"
+  },
+  {
+    "drawId": "20211027",
+    "date": "2021-04-02",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      21,
+      34,
+      40,
+      47
+    ],
+    "stars": [
+      2,
+      5
+    ],
+    "deadlineDate": "2021-07-02"
+  },
+  {
+    "drawId": "20211028",
+    "date": "2021-04-06",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      21,
+      37,
+      38,
+      50
+    ],
+    "stars": [
+      7,
+      8
+    ],
+    "deadlineDate": "2021-07-06"
+  },
+  {
+    "drawId": "20211029",
+    "date": "2021-04-09",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      8,
+      32,
+      35,
+      44
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2021-07-09"
+  },
+  {
+    "drawId": "20211030",
+    "date": "2021-04-13",
+    "day": "TUESDAY",
+    "numbers": [
+      16,
+      20,
+      31,
+      47,
+      50
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2021-07-13"
+  },
+  {
+    "drawId": "20211031",
+    "date": "2021-04-16",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      11,
+      29,
+      40,
+      48
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2021-07-16"
+  },
+  {
+    "drawId": "20211032",
+    "date": "2021-04-20",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      17,
+      28,
+      41,
+      46
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2021-07-20"
+  },
+  {
+    "drawId": "20211033",
+    "date": "2021-04-23",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      14,
+      15,
+      19,
+      29
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2021-07-23"
+  },
+  {
+    "drawId": "20211034",
+    "date": "2021-04-27",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      14,
+      24,
+      35,
+      49
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2021-07-27"
+  },
+  {
+    "drawId": "20211035",
+    "date": "2021-04-30",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      16,
+      24,
+      28,
+      46
+    ],
+    "stars": [
+      2,
+      11
+    ],
+    "deadlineDate": "2021-07-30"
+  },
+  {
+    "drawId": "20211036",
+    "date": "2021-05-04",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      10,
+      13,
+      28,
+      46
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2021-08-03"
+  },
+  {
+    "drawId": "20211037",
+    "date": "2021-05-07",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      22,
+      33,
+      38,
+      47
+    ],
+    "stars": [
+      8,
+      9
+    ],
+    "deadlineDate": "2021-08-06"
+  },
+  {
+    "drawId": "20211038",
+    "date": "2021-05-11",
+    "day": "TUESDAY",
+    "numbers": [
+      14,
+      25,
+      34,
+      43,
+      46
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2021-08-10"
+  },
+  {
+    "drawId": "20211039",
+    "date": "2021-05-14",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      16,
+      18,
+      29,
+      38
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2021-08-13"
+  },
+  {
+    "drawId": "20211040",
+    "date": "2021-05-18",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      13,
+      38,
+      39,
+      40
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2021-08-17"
+  },
+  {
+    "drawId": "20211041",
+    "date": "2021-05-21",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      9,
+      13,
+      15,
+      35
+    ],
+    "stars": [
+      3,
+      10
+    ],
+    "deadlineDate": "2021-08-20"
+  },
+  {
+    "drawId": "20211042",
+    "date": "2021-05-25",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      21,
+      26,
+      30,
+      38
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2021-08-24"
+  },
+  {
+    "drawId": "20211043",
+    "date": "2021-05-28",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      13,
+      16,
+      34,
+      40
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2021-08-27"
+  },
+  {
+    "drawId": "20211044",
+    "date": "2021-06-01",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      10,
+      26,
+      35,
+      44
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2021-08-31"
+  },
+  {
+    "drawId": "20211045",
+    "date": "2021-06-04",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      20,
+      36,
+      40,
+      46
+    ],
+    "stars": [
+      2,
+      4
+    ],
+    "deadlineDate": "2021-09-03"
+  },
+  {
+    "drawId": "20211046",
+    "date": "2021-06-08",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      11,
+      26,
+      36,
+      47
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2021-09-07"
+  },
+  {
+    "drawId": "20211047",
+    "date": "2021-06-11",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      17,
+      21,
+      33,
+      39
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2021-09-10"
+  },
+  {
+    "drawId": "20211048",
+    "date": "2021-06-15",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      21,
+      26,
+      30,
+      31
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2021-09-14"
+  },
+  {
+    "drawId": "20211049",
+    "date": "2021-06-18",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      20,
+      27,
+      30,
+      41
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2021-09-17"
+  },
+  {
+    "drawId": "20211050",
+    "date": "2021-06-22",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      24,
+      26,
+      27,
+      41
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2021-09-21"
+  },
+  {
+    "drawId": "20211051",
+    "date": "2021-06-25",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      29,
+      30,
+      33,
+      36
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2021-09-24"
+  },
+  {
+    "drawId": "20211052",
+    "date": "2021-06-29",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      12,
+      20,
+      24,
+      48
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2021-09-28"
+  },
+  {
+    "drawId": "20211053",
+    "date": "2021-07-02",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      14,
+      29,
+      38,
+      49
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2021-10-01"
+  },
+  {
+    "drawId": "20211054",
+    "date": "2021-07-06",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      5,
+      21,
+      27,
+      42
+    ],
+    "stars": [
+      9,
+      11
+    ],
+    "deadlineDate": "2021-10-05"
+  },
+  {
+    "drawId": "20211055",
+    "date": "2021-07-09",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      19,
+      36,
+      37,
+      49
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2021-10-08"
+  },
+  {
+    "drawId": "20211056",
+    "date": "2021-07-13",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      6,
+      8,
+      11,
+      22
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2021-10-12"
+  },
+  {
+    "drawId": "20211057",
+    "date": "2021-07-16",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      16,
+      42,
+      47,
+      49
+    ],
+    "stars": [
+      3,
+      11
+    ],
+    "deadlineDate": "2021-10-15"
+  },
+  {
+    "drawId": "20211058",
+    "date": "2021-07-20",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      12,
+      19,
+      41,
+      48
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2021-10-19"
+  },
+  {
+    "drawId": "20211059",
+    "date": "2021-07-23",
+    "day": "FRIDAY",
+    "numbers": [
+      23,
+      24,
+      26,
+      34,
+      50
+    ],
+    "stars": [
+      2,
+      4
+    ],
+    "deadlineDate": "2021-10-22"
+  },
+  {
+    "drawId": "20211060",
+    "date": "2021-07-27",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      9,
+      19,
+      21,
+      25
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2021-10-26"
+  },
+  {
+    "drawId": "20211061",
+    "date": "2021-07-30",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      23,
+      33,
+      35,
+      37
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2021-10-29"
+  },
+  {
+    "drawId": "20211062",
+    "date": "2021-08-03",
+    "day": "TUESDAY",
+    "numbers": [
+      17,
+      21,
+      23,
+      45,
+      46
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2021-11-02"
+  },
+  {
+    "drawId": "20211063",
+    "date": "2021-08-06",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      14,
+      21,
+      26,
+      32
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2021-11-05"
+  },
+  {
+    "drawId": "20211064",
+    "date": "2021-08-10",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      37,
+      47,
+      48,
+      49
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2021-11-09"
+  },
+  {
+    "drawId": "20211065",
+    "date": "2021-08-13",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      12,
+      44,
+      47,
+      49
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2021-11-12"
+  },
+  {
+    "drawId": "20211066",
+    "date": "2021-08-17",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      31,
+      41,
+      42,
+      47
+    ],
+    "stars": [
+      4,
+      6
+    ],
+    "deadlineDate": "2021-11-16"
+  },
+  {
+    "drawId": "20211067",
+    "date": "2021-08-20",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      9,
+      19,
+      20,
+      23
+    ],
+    "stars": [
+      9,
+      11
+    ],
+    "deadlineDate": "2021-11-19"
+  },
+  {
+    "drawId": "20211068",
+    "date": "2021-08-24",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      21,
+      36,
+      44,
+      50
+    ],
+    "stars": [
+      3,
+      10
+    ],
+    "deadlineDate": "2021-11-23"
+  },
+  {
+    "drawId": "20211069",
+    "date": "2021-08-27",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      3,
+      31,
+      46,
+      50
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2021-11-26"
+  },
+  {
+    "drawId": "20211070",
+    "date": "2021-08-31",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      13,
+      17,
+      32,
+      43
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2021-11-30"
+  },
+  {
+    "drawId": "20211071",
+    "date": "2021-09-03",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      7,
+      13,
+      29,
+      35
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2021-12-03"
+  },
+  {
+    "drawId": "20211072",
+    "date": "2021-09-07",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      19,
+      35,
+      42,
+      43
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2021-12-07"
+  },
+  {
+    "drawId": "20211073",
+    "date": "2021-09-10",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      6,
+      7,
+      18,
+      28
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2021-12-10"
+  },
+  {
+    "drawId": "20211074",
+    "date": "2021-09-14",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      18,
+      35,
+      38,
+      45
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2021-12-14"
+  },
+  {
+    "drawId": "20211075",
+    "date": "2021-09-17",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      7,
+      8,
+      10,
+      34
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2021-12-17"
+  },
+  {
+    "drawId": "20211076",
+    "date": "2021-09-21",
+    "day": "TUESDAY",
+    "numbers": [
+      20,
+      25,
+      26,
+      30,
+      38
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2021-12-21"
+  },
+  {
+    "drawId": "20211077",
+    "date": "2021-09-24",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      12,
+      20,
+      27,
+      41
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2021-12-24"
+  },
+  {
+    "drawId": "20211078",
+    "date": "2021-09-28",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      7,
+      12,
+      33,
+      39
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2021-12-28"
+  },
+  {
+    "drawId": "20211079",
+    "date": "2021-10-01",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      15,
+      19,
+      26,
+      48
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2021-12-01"
+  },
+  {
+    "drawId": "20211080",
+    "date": "2021-10-05",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      13,
+      14,
+      36,
+      45
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2021-12-05"
+  },
+  {
+    "drawId": "20211081",
+    "date": "2021-10-08",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      10,
+      23,
+      42,
+      46
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2021-12-08"
+  },
+  {
+    "drawId": "20211082",
+    "date": "2021-10-12",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      13,
+      22,
+      45,
+      49
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2021-12-12"
+  },
+  {
+    "drawId": "20211083",
+    "date": "2021-10-15",
+    "day": "FRIDAY",
+    "numbers": [
+      21,
+      26,
+      31,
+      34,
+      49
+    ],
+    "stars": [
+      2,
+      5
+    ],
+    "deadlineDate": "2021-12-15"
+  },
+  {
+    "drawId": "20211084",
+    "date": "2021-10-19",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      20,
+      36,
+      40,
+      41
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2021-12-19"
+  },
+  {
+    "drawId": "20211085",
+    "date": "2021-10-22",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      17,
+      22,
+      33,
+      39
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2021-12-22"
+  },
+  {
+    "drawId": "20211086",
+    "date": "2021-10-26",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      15,
+      20,
+      42,
+      44
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2021-12-26"
+  },
+  {
+    "drawId": "20211087",
+    "date": "2021-10-29",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      15,
+      28,
+      32,
+      49
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2021-12-29"
+  },
+  {
+    "drawId": "20211088",
+    "date": "2021-11-02",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      3,
+      17,
+      29,
+      43
+    ],
+    "stars": [
+      1,
+      4
+    ],
+    "deadlineDate": "2022-01-02"
+  },
+  {
+    "drawId": "20211089",
+    "date": "2021-11-05",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      12,
+      25,
+      30,
+      41
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2022-01-05"
+  },
+  {
+    "drawId": "20211090",
+    "date": "2021-11-09",
+    "day": "TUESDAY",
+    "numbers": [
+      17,
+      25,
+      26,
+      33,
+      36
+    ],
+    "stars": [
+      1,
+      8
+    ],
+    "deadlineDate": "2022-01-09"
+  },
+  {
+    "drawId": "20211091",
+    "date": "2021-11-12",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      9,
+      15,
+      47,
+      50
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2022-01-12"
+  },
+  {
+    "drawId": "20211092",
+    "date": "2021-11-16",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      19,
+      21,
+      32,
+      36
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2022-01-16"
+  },
+  {
+    "drawId": "20211093",
+    "date": "2021-11-19",
+    "day": "FRIDAY",
+    "numbers": [
+      22,
+      26,
+      38,
+      47,
+      50
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2022-01-19"
+  },
+  {
+    "drawId": "20211094",
+    "date": "2021-11-23",
+    "day": "TUESDAY",
+    "numbers": [
+      17,
+      21,
+      36,
+      42,
+      46
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2022-01-23"
+  },
+  {
+    "drawId": "20211095",
+    "date": "2021-11-26",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      20,
+      41,
+      42,
+      50
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2022-01-26"
+  },
+  {
+    "drawId": "20211096",
+    "date": "2021-11-30",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      20,
+      26,
+      33,
+      43
+    ],
+    "stars": [
+      1,
+      4
+    ],
+    "deadlineDate": "2022-01-30"
+  },
+  {
+    "drawId": "20211097",
+    "date": "2021-12-03",
+    "day": "FRIDAY",
+    "numbers": [
+      21,
+      22,
+      29,
+      32,
+      46
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2022-02-02"
+  },
+  {
+    "drawId": "20211098",
+    "date": "2021-12-07",
+    "day": "TUESDAY",
+    "numbers": [
+      22,
+      31,
+      38,
+      46,
+      47
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2022-02-06"
+  },
+  {
+    "drawId": "20211099",
+    "date": "2021-12-10",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      21,
+      33,
+      38,
+      42
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2022-02-09"
+  },
+  {
+    "drawId": "20211100",
+    "date": "2021-12-14",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      21,
+      37,
+      47,
+      48
+    ],
+    "stars": [
+      3,
+      6
+    ],
+    "deadlineDate": "2022-02-13"
+  },
+  {
+    "drawId": "20211101",
+    "date": "2021-12-17",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      2,
+      15,
+      30,
+      35
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2022-02-16"
+  },
+  {
+    "drawId": "20211102",
+    "date": "2021-12-21",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      17,
+      21,
+      34,
+      38
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2022-02-20"
+  },
+  {
+    "drawId": "20211103",
+    "date": "2021-12-24",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      26,
+      28,
+      34,
+      41
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2022-02-23"
+  },
+  {
+    "drawId": "20211104",
+    "date": "2021-12-28",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      6,
+      15,
+      17,
+      29
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2022-02-27"
+  },
+  {
+    "drawId": "20211105",
+    "date": "2021-12-31",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      22,
+      25,
+      43,
+      49
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2022-03-02"
+  },
+  {
+    "drawId": "20222001",
+    "date": "2022-01-04",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      28,
+      35,
+      36,
+      41
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2022-03-06"
+  },
+  {
+    "drawId": "20222002",
+    "date": "2022-01-07",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      14,
+      37,
+      44,
+      50
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2022-03-09"
+  },
+  {
+    "drawId": "20222003",
+    "date": "2022-01-11",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      23,
+      32,
+      33,
+      44
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2022-03-13"
+  },
+  {
+    "drawId": "20222004",
+    "date": "2022-01-14",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      17,
+      25,
+      31,
+      46
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2022-03-16"
+  },
+  {
+    "drawId": "20222005",
+    "date": "2022-01-18",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      12,
+      19,
+      24,
+      30
+    ],
+    "stars": [
+      2,
+      5
+    ],
+    "deadlineDate": "2022-03-20"
+  },
+  {
+    "drawId": "20222006",
+    "date": "2022-01-21",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      14,
+      35,
+      36,
+      39
+    ],
+    "stars": [
+      7,
+      12
+    ],
+    "deadlineDate": "2022-03-23"
+  },
+  {
+    "drawId": "20222007",
+    "date": "2022-01-25",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      16,
+      18,
+      39,
+      47
+    ],
+    "stars": [
+      2,
+      4
+    ],
+    "deadlineDate": "2022-03-27"
+  },
+  {
+    "drawId": "20222008",
+    "date": "2022-01-28",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      25,
+      29,
+      34,
+      45
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2022-03-30"
+  },
+  {
+    "drawId": "20222009",
+    "date": "2022-02-01",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      19,
+      36,
+      38,
+      49
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2022-04-03"
+  },
+  {
+    "drawId": "20222010",
+    "date": "2022-02-04",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      25,
+      38,
+      43,
+      49
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2022-04-06"
+  },
+  {
+    "drawId": "20222011",
+    "date": "2022-02-08",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      20,
+      34,
+      37,
+      43
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2022-04-10"
+  },
+  {
+    "drawId": "20222012",
+    "date": "2022-02-11",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      18,
+      38,
+      42,
+      45
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2022-04-13"
+  },
+  {
+    "drawId": "20222013",
+    "date": "2022-02-15",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      20,
+      31,
+      33,
+      44
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2022-04-17"
+  },
+  {
+    "drawId": "20222014",
+    "date": "2022-02-18",
+    "day": "FRIDAY",
+    "numbers": [
+      25,
+      38,
+      41,
+      43,
+      50
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2022-04-20"
+  },
+  {
+    "drawId": "20222015",
+    "date": "2022-02-22",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      9,
+      14,
+      26,
+      32
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2022-04-24"
+  },
+  {
+    "drawId": "20222016",
+    "date": "2022-02-25",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      13,
+      24,
+      30,
+      42
+    ],
+    "stars": [
+      1,
+      5
+    ],
+    "deadlineDate": "2022-04-27"
+  },
+  {
+    "drawId": "20222017",
+    "date": "2022-03-01",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      24,
+      26,
+      39,
+      42
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2022-05-01"
+  },
+  {
+    "drawId": "20222018",
+    "date": "2022-03-04",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      20,
+      40,
+      42,
+      43
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2022-05-04"
+  },
+  {
+    "drawId": "20222019",
+    "date": "2022-03-08",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      18,
+      21,
+      25,
+      31
+    ],
+    "stars": [
+      2,
+      9
+    ],
+    "deadlineDate": "2022-05-08"
+  },
+  {
+    "drawId": "20222020",
+    "date": "2022-03-11",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      19,
+      22,
+      23,
+      48
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2022-05-11"
+  },
+  {
+    "drawId": "20222021",
+    "date": "2022-03-15",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      2,
+      12,
+      19,
+      26
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2022-05-15"
+  },
+  {
+    "drawId": "20222022",
+    "date": "2022-03-18",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      9,
+      14,
+      17,
+      43
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2022-05-18"
+  },
+  {
+    "drawId": "20222023",
+    "date": "2022-03-22",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      17,
+      21,
+      29,
+      40
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2022-05-22"
+  },
+  {
+    "drawId": "20222024",
+    "date": "2022-03-25",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      10,
+      24,
+      27,
+      29
+    ],
+    "stars": [
+      5,
+      12
+    ],
+    "deadlineDate": "2022-05-25"
+  },
+  {
+    "drawId": "20222025",
+    "date": "2022-03-29",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      11,
+      33,
+      42,
+      43
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2022-05-29"
+  },
+  {
+    "drawId": "20222026",
+    "date": "2022-04-01",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      7,
+      21,
+      31,
+      45
+    ],
+    "stars": [
+      4,
+      10
+    ],
+    "deadlineDate": "2022-06-01"
+  },
+  {
+    "drawId": "20222027",
+    "date": "2022-04-05",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      11,
+      13,
+      24,
+      49
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2022-06-05"
+  },
+  {
+    "drawId": "20222028",
+    "date": "2022-04-08",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      15,
+      16,
+      38,
+      45
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2022-06-08"
+  },
+  {
+    "drawId": "20222029",
+    "date": "2022-04-12",
+    "day": "TUESDAY",
+    "numbers": [
+      21,
+      30,
+      31,
+      35,
+      47
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2022-06-12"
+  },
+  {
+    "drawId": "20222030",
+    "date": "2022-04-15",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      24,
+      30,
+      32,
+      48
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2022-06-15"
+  },
+  {
+    "drawId": "20222031",
+    "date": "2022-04-19",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      12,
+      17,
+      28,
+      46
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2022-06-19"
+  },
+  {
+    "drawId": "20222032",
+    "date": "2022-04-22",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      11,
+      21,
+      35,
+      36
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2022-06-22"
+  },
+  {
+    "drawId": "20222033",
+    "date": "2022-04-26",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      25,
+      28,
+      34,
+      45
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2022-06-26"
+  },
+  {
+    "drawId": "20222034",
+    "date": "2022-04-29",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      11,
+      20,
+      36,
+      37
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2022-06-29"
+  },
+  {
+    "drawId": "20222035",
+    "date": "2022-05-03",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      20,
+      26,
+      47,
+      48
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2022-07-03"
+  },
+  {
+    "drawId": "20222036",
+    "date": "2022-05-06",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      8,
+      18,
+      24,
+      40
+    ],
+    "stars": [
+      3,
+      11
+    ],
+    "deadlineDate": "2022-07-06"
+  },
+  {
+    "drawId": "20222037",
+    "date": "2022-05-10",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      25,
+      27,
+      28,
+      29
+    ],
+    "stars": [
+      4,
+      9
+    ],
+    "deadlineDate": "2022-07-10"
+  },
+  {
+    "drawId": "20222038",
+    "date": "2022-05-13",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      11,
+      17,
+      45,
+      48
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2022-07-13"
+  },
+  {
+    "drawId": "20222039",
+    "date": "2022-05-17",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      28,
+      30,
+      48,
+      49
+    ],
+    "stars": [
+      5,
+      11
+    ],
+    "deadlineDate": "2022-07-17"
+  },
+  {
+    "drawId": "20222040",
+    "date": "2022-05-20",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      22,
+      23,
+      32,
+      50
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2022-07-20"
+  },
+  {
+    "drawId": "20222041",
+    "date": "2022-05-24",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      13,
+      27,
+      36,
+      37
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2022-07-24"
+  },
+  {
+    "drawId": "20222042",
+    "date": "2022-05-27",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      23,
+      28,
+      34,
+      48
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2022-07-27"
+  },
+  {
+    "drawId": "20222043",
+    "date": "2022-05-31",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      10,
+      13,
+      42,
+      49
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2022-07-31"
+  },
+  {
+    "drawId": "20222044",
+    "date": "2022-06-03",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      28,
+      29,
+      34,
+      48
+    ],
+    "stars": [
+      9,
+      11
+    ],
+    "deadlineDate": "2022-08-03"
+  },
+  {
+    "drawId": "20222045",
+    "date": "2022-06-07",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      16,
+      17,
+      25,
+      31
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2022-08-07"
+  },
+  {
+    "drawId": "20222046",
+    "date": "2022-06-10",
+    "day": "FRIDAY",
+    "numbers": [
+      17,
+      26,
+      36,
+      37,
+      40
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2022-08-10"
+  },
+  {
+    "drawId": "20222047",
+    "date": "2022-06-14",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      7,
+      27,
+      34,
+      40
+    ],
+    "stars": [
+      3,
+      11
+    ],
+    "deadlineDate": "2022-08-14"
+  },
+  {
+    "drawId": "20222048",
+    "date": "2022-06-17",
+    "day": "FRIDAY",
+    "numbers": [
+      19,
+      21,
+      22,
+      31,
+      38
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2022-08-17"
+  },
+  {
+    "drawId": "20222049",
+    "date": "2022-06-21",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      23,
+      36,
+      39,
+      47
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2022-08-21"
+  },
+  {
+    "drawId": "20222050",
+    "date": "2022-06-24",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      17,
+      28,
+      44,
+      50
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2022-08-24"
+  },
+  {
+    "drawId": "20222051",
+    "date": "2022-06-28",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      35,
+      42,
+      47,
+      48
+    ],
+    "stars": [
+      2,
+      11
+    ],
+    "deadlineDate": "2022-08-28"
+  },
+  {
+    "drawId": "22052",
+    "date": "2022-07-01",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      18,
+      24,
+      34,
+      46
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2022-09-30"
+  },
+  {
+    "drawId": "22053",
+    "date": "2022-07-05",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      10,
+      25,
+      45,
+      48
+    ],
+    "stars": [
+      3,
+      6
+    ],
+    "deadlineDate": "2022-10-04",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "22054",
+    "date": "2022-07-08",
+    "day": "FRIDAY",
+    "numbers": [
+      28,
+      31,
+      35,
+      43,
+      46
+    ],
+    "stars": [
+      4,
+      7
+    ],
+    "deadlineDate": "2022-10-07",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "22055",
+    "date": "2022-07-12",
+    "day": "TUESDAY",
+    "numbers": [
+      14,
+      18,
+      24,
+      25,
+      50
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2022-10-11",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "22056",
+    "date": "2022-07-15",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      17,
+      29,
+      38,
+      39
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2022-10-14",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "22057",
+    "date": "2022-07-19",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      23,
+      27,
+      40,
+      41
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2022-10-18",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "22058",
+    "date": "2022-07-22",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      18,
+      29,
+      32,
+      50
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2022-10-21",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "22059",
+    "date": "2022-07-26",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      5,
+      17,
+      25,
+      27
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2022-10-25",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "22060",
+    "date": "2022-07-29",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      23,
+      38,
+      43,
+      48
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2022-10-28",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "22061",
+    "date": "2022-08-02",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      18,
+      28,
+      40,
+      48
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2022-11-01",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "22062",
+    "date": "2022-08-05",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      29,
+      33,
+      35,
+      44
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2022-11-04",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "22063",
+    "date": "2022-08-09",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      19,
+      21,
+      27,
+      47
+    ],
+    "stars": [
+      5,
+      11
+    ],
+    "deadlineDate": "2022-11-08",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "22064",
+    "date": "2022-08-12",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      17,
+      34,
+      35,
+      42
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2022-11-11",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "22065",
+    "date": "2022-08-16",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      14,
+      25,
+      32,
+      39
+    ],
+    "stars": [
+      7,
+      8
+    ],
+    "deadlineDate": "2022-11-15",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "20222066",
+    "date": "2022-08-19",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      9,
+      13,
+      19,
+      38
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2022-10-19"
+  },
+  {
+    "drawId": "22067",
+    "date": "2022-08-23",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      26,
+      31,
+      39,
+      48
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2022-11-22",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "22068",
+    "date": "2022-08-26",
+    "day": "FRIDAY",
+    "numbers": [
+      22,
+      23,
+      25,
+      38,
+      44
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2022-11-25",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "22069",
+    "date": "2022-08-30",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      6,
+      10,
+      15,
+      19
+    ],
+    "stars": [
+      1,
+      4
+    ],
+    "deadlineDate": "2022-11-29",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "22070",
+    "date": "2022-09-02",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      12,
+      13,
+      20,
+      45
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2022-12-02",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "22071",
+    "date": "2022-09-06",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      10,
+      22,
+      29,
+      44
+    ],
+    "stars": [
+      4,
+      5
+    ],
+    "deadlineDate": "2022-12-06",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "22072",
+    "date": "2022-09-09",
+    "day": "FRIDAY",
+    "numbers": [
+      17,
+      23,
+      24,
+      26,
+      27
+    ],
+    "stars": [
+      4,
+      9
+    ],
+    "deadlineDate": "2022-12-09",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "22073",
+    "date": "2022-09-13",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      12,
+      15,
+      40,
+      47
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2022-12-13",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "22074",
+    "date": "2022-09-16",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      27,
+      36,
+      45,
+      49
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2022-12-16",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "22075",
+    "date": "2022-09-20",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      21,
+      23,
+      32,
+      48
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2022-12-20",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "22076",
+    "date": "2022-09-23",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      15,
+      22,
+      35,
+      48
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2022-12-23",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "22077",
+    "date": "2022-09-27",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      20,
+      21,
+      34,
+      44
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2022-12-27",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "22078",
+    "date": "2022-09-30",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      2,
+      11,
+      16,
+      26
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2022-12-30",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "22079",
+    "date": "2022-10-04",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      18,
+      28,
+      42,
+      43
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2023-01-03",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "22080",
+    "date": "2022-10-07",
+    "day": "FRIDAY",
+    "numbers": [
+      26,
+      27,
+      42,
+      45,
+      50
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2023-01-06",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "22081",
+    "date": "2022-10-11",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      23,
+      32,
+      35,
+      40
+    ],
+    "stars": [
+      1,
+      8
+    ],
+    "deadlineDate": "2023-01-10",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "22082",
+    "date": "2022-10-14",
+    "day": "FRIDAY",
+    "numbers": [
+      24,
+      28,
+      29,
+      34,
+      48
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2023-01-13",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "22083",
+    "date": "2022-10-18",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      5,
+      13,
+      42,
+      48
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2023-01-17",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "22084",
+    "date": "2022-10-21",
+    "day": "FRIDAY",
+    "numbers": [
+      25,
+      26,
+      28,
+      38,
+      40
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2023-01-20",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "22085",
+    "date": "2022-10-25",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      24,
+      34,
+      39,
+      46
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2023-01-24",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "22086",
+    "date": "2022-10-28",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      16,
+      21,
+      28,
+      35
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2023-01-27",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "22087",
+    "date": "2022-11-01",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      37,
+      42,
+      47,
+      48
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2023-01-31",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "22088",
+    "date": "2022-11-04",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      11,
+      37,
+      45,
+      47
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2023-02-03",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "22089",
+    "date": "2022-11-08",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      5,
+      32,
+      33,
+      50
+    ],
+    "stars": [
+      1,
+      8
+    ],
+    "deadlineDate": "2023-02-07",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "22090",
+    "date": "2022-11-11",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      19,
+      24,
+      25,
+      44
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2023-02-10",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "22091",
+    "date": "2022-11-15",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      21,
+      24,
+      31,
+      33
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2023-02-14",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "22092",
+    "date": "2022-11-18",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      16,
+      19,
+      35,
+      41
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2023-02-17",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "22093",
+    "date": "2022-11-22",
+    "day": "TUESDAY",
+    "numbers": [
+      21,
+      22,
+      24,
+      29,
+      42
+    ],
+    "stars": [
+      3,
+      11
+    ],
+    "deadlineDate": "2023-02-21",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "22094",
+    "date": "2022-11-25",
+    "day": "FRIDAY",
+    "numbers": [
+      19,
+      21,
+      35,
+      37,
+      39
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2023-02-24",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "22095",
+    "date": "2022-11-29",
+    "day": "TUESDAY",
+    "numbers": [
+      15,
+      20,
+      24,
+      35,
+      38
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2023-02-28",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "22096",
+    "date": "2022-12-02",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      21,
+      35,
+      39,
+      45
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2023-03-03",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "22097",
+    "date": "2022-12-06",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      20,
+      25,
+      26,
+      27
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2023-03-07",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "22098",
+    "date": "2022-12-09",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      27,
+      31,
+      46,
+      50
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2023-03-10",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "22099",
+    "date": "2022-12-13",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      9,
+      12,
+      26,
+      30
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2023-03-14",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "22100",
+    "date": "2022-12-16",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      15,
+      19,
+      35,
+      44
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2023-03-17",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "22101",
+    "date": "2022-12-20",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      11,
+      17,
+      20,
+      27
+    ],
+    "stars": [
+      4,
+      5
+    ],
+    "deadlineDate": "2023-03-21",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "22102",
+    "date": "2022-12-23",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      17,
+      23,
+      26,
+      35
+    ],
+    "stars": [
+      5,
+      11
+    ],
+    "deadlineDate": "2023-03-24",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "22103",
+    "date": "2022-12-27",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      31,
+      33,
+      34,
+      43
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2023-03-28",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "22104",
+    "date": "2022-12-30",
+    "day": "FRIDAY",
+    "numbers": [
+      17,
+      34,
+      42,
+      47,
+      48
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2023-03-31",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23001",
+    "date": "2023-01-03",
+    "day": "TUESDAY",
+    "numbers": [
+      20,
+      21,
+      29,
+      45,
+      46
+    ],
+    "stars": [
+      3,
+      10
+    ],
+    "deadlineDate": "2023-04-04",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23002",
+    "date": "2023-01-06",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      31,
+      35,
+      44,
+      45
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2023-04-07",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23003",
+    "date": "2023-01-10",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      13,
+      34,
+      40,
+      42
+    ],
+    "stars": [
+      3,
+      10
+    ],
+    "deadlineDate": "2023-04-11",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23004",
+    "date": "2023-01-13",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      13,
+      25,
+      33,
+      37
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2023-04-14",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23005",
+    "date": "2023-01-17",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      21,
+      30,
+      46,
+      50
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2023-04-18",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23006",
+    "date": "2023-01-20",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      6,
+      13,
+      40,
+      42
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2023-04-21",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23007",
+    "date": "2023-01-24",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      27,
+      41,
+      43,
+      47
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2023-04-25",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23008",
+    "date": "2023-01-27",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      9,
+      15,
+      19,
+      31
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2023-04-28",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23009",
+    "date": "2023-01-31",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      12,
+      19,
+      33,
+      43
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2023-05-02",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23010",
+    "date": "2023-02-03",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      14,
+      17,
+      32,
+      45
+    ],
+    "stars": [
+      3,
+      10
+    ],
+    "deadlineDate": "2023-05-05",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23011",
+    "date": "2023-02-07",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      8,
+      34,
+      44,
+      47
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2023-05-09",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23012",
+    "date": "2023-02-10",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      13,
+      25,
+      36,
+      47
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2023-05-12",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23013",
+    "date": "2023-02-14",
+    "day": "TUESDAY",
+    "numbers": [
+      24,
+      26,
+      38,
+      43,
+      46
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2023-05-16",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23014",
+    "date": "2023-02-17",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      23,
+      27,
+      42,
+      45
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2023-05-19",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23015",
+    "date": "2023-02-21",
+    "day": "TUESDAY",
+    "numbers": [
+      21,
+      22,
+      34,
+      41,
+      49
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2023-05-23",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "23016",
+    "date": "2023-02-24",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      23,
+      34,
+      42,
+      48
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2023-05-26",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "23017",
+    "date": "2023-02-28",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      29,
+      33,
+      37,
+      47
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2023-05-30",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23018",
+    "date": "2023-03-03",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      6,
+      8,
+      24,
+      50
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2023-06-02",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23019",
+    "date": "2023-03-07",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      13,
+      24,
+      35,
+      50
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2023-06-06",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23020",
+    "date": "2023-03-10",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      16,
+      37,
+      38,
+      48
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2023-06-09",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23021",
+    "date": "2023-03-14",
+    "day": "TUESDAY",
+    "numbers": [
+      16,
+      26,
+      28,
+      31,
+      46
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2023-06-13",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23022",
+    "date": "2023-03-17",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      15,
+      26,
+      37,
+      49
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2023-06-16",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23023",
+    "date": "2023-03-21",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      9,
+      20,
+      29,
+      32
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2023-06-20",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23024",
+    "date": "2023-03-24",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      12,
+      25,
+      36,
+      46
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2023-06-23",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23025",
+    "date": "2023-03-28",
+    "day": "TUESDAY",
+    "numbers": [
+      16,
+      21,
+      34,
+      36,
+      44
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2023-06-27",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23026",
+    "date": "2023-03-31",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      18,
+      28,
+      34,
+      47
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2023-06-30",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23027",
+    "date": "2023-04-04",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      16,
+      31,
+      33,
+      50
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2023-07-04",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23028",
+    "date": "2023-04-07",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      26,
+      28,
+      36,
+      46
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2023-07-07",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23029",
+    "date": "2023-04-11",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      14,
+      16,
+      19,
+      29
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2023-07-11",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23030",
+    "date": "2023-04-14",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      11,
+      37,
+      44,
+      49
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2023-07-14",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "23031",
+    "date": "2023-04-18",
+    "day": "TUESDAY",
+    "numbers": [
+      17,
+      21,
+      23,
+      35,
+      37
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2023-07-18",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "23032",
+    "date": "2023-04-21",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      8,
+      18,
+      33,
+      42
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2023-07-21",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "23033",
+    "date": "2023-04-25",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      29,
+      30,
+      40,
+      45
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2023-07-25",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "23034",
+    "date": "2023-04-28",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      13,
+      16,
+      23,
+      34
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2023-07-28",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "23035",
+    "date": "2023-05-02",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      32,
+      44,
+      47,
+      48
+    ],
+    "stars": [
+      7,
+      8
+    ],
+    "deadlineDate": "2023-08-01",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "23036",
+    "date": "2023-05-05",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      8,
+      18,
+      34,
+      49
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2023-08-04",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "23037",
+    "date": "2023-05-09",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      17,
+      21,
+      28,
+      46
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2023-08-08",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23038",
+    "date": "2023-05-12",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      10,
+      13,
+      39,
+      44
+    ],
+    "stars": [
+      4,
+      6
+    ],
+    "deadlineDate": "2023-08-11",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23039",
+    "date": "2023-05-16",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      6,
+      9,
+      14,
+      37
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2023-08-15",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23040",
+    "date": "2023-05-19",
+    "day": "FRIDAY",
+    "numbers": [
+      18,
+      27,
+      34,
+      41,
+      49
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2023-08-18",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23041",
+    "date": "2023-05-23",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      6,
+      14,
+      23,
+      34
+    ],
+    "stars": [
+      2,
+      11
+    ],
+    "deadlineDate": "2023-08-22",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23042",
+    "date": "2023-05-26",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      25,
+      37,
+      38,
+      41
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2023-08-25",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "23043",
+    "date": "2023-05-30",
+    "day": "TUESDAY",
+    "numbers": [
+      27,
+      29,
+      32,
+      33,
+      47
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2023-08-29",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "23044",
+    "date": "2023-06-02",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      12,
+      15,
+      25,
+      43
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2023-09-01",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "23045",
+    "date": "2023-06-06",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      21,
+      32,
+      39,
+      50
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2023-09-05",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23046",
+    "date": "2023-06-09",
+    "day": "FRIDAY",
+    "numbers": [
+      18,
+      26,
+      36,
+      41,
+      50
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2023-09-08",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23047",
+    "date": "2023-06-13",
+    "day": "TUESDAY",
+    "numbers": [
+      15,
+      16,
+      21,
+      41,
+      50
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2023-09-12",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23048",
+    "date": "2023-06-16",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      26,
+      34,
+      41,
+      44
+    ],
+    "stars": [
+      9,
+      11
+    ],
+    "deadlineDate": "2023-09-15",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23049",
+    "date": "2023-06-20",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      17,
+      28,
+      32,
+      35
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2023-09-19",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23050",
+    "date": "2023-06-23",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      3,
+      11,
+      33,
+      46
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2023-09-22",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23051",
+    "date": "2023-06-27",
+    "day": "TUESDAY",
+    "numbers": [
+      17,
+      22,
+      23,
+      27,
+      44
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2023-09-26",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23052",
+    "date": "2023-06-30",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      6,
+      25,
+      29,
+      36
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2023-09-29",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23053",
+    "date": "2023-07-04",
+    "day": "TUESDAY",
+    "numbers": [
+      14,
+      17,
+      23,
+      36,
+      44
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2023-10-03",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23054",
+    "date": "2023-07-07",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      11,
+      12,
+      19,
+      38
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2023-10-06",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23055",
+    "date": "2023-07-11",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      11,
+      28,
+      42,
+      48
+    ],
+    "stars": [
+      4,
+      9
+    ],
+    "deadlineDate": "2023-10-10",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "23056",
+    "date": "2023-07-14",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      8,
+      29,
+      35,
+      48
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2023-10-13",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23057",
+    "date": "2023-07-18",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      12,
+      34,
+      35,
+      45
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2023-10-17",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23058",
+    "date": "2023-07-21",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      31,
+      33,
+      35,
+      36
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2023-10-20",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23059",
+    "date": "2023-07-25",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      7,
+      11,
+      27,
+      37
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2023-10-24",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23060",
+    "date": "2023-07-28",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      32,
+      33,
+      34,
+      38
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2023-10-27",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23061",
+    "date": "2023-08-01",
+    "day": "TUESDAY",
+    "numbers": [
+      25,
+      27,
+      35,
+      40,
+      45
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2023-10-31",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "23062",
+    "date": "2023-08-04",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      20,
+      31,
+      44,
+      48
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2023-11-03",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23063",
+    "date": "2023-08-08",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      9,
+      33,
+      35,
+      40
+    ],
+    "stars": [
+      3,
+      6
+    ],
+    "deadlineDate": "2023-11-07",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23064",
+    "date": "2023-08-11",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      6,
+      10,
+      13,
+      34
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2023-11-10",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23065",
+    "date": "2023-08-15",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      5,
+      9,
+      32,
+      43
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2023-11-14",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23066",
+    "date": "2023-08-18",
+    "day": "FRIDAY",
+    "numbers": [
+      23,
+      25,
+      30,
+      44,
+      47
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2023-11-17",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23067",
+    "date": "2023-08-22",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      9,
+      23,
+      32,
+      40
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2023-11-21",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "23068",
+    "date": "2023-08-25",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      17,
+      34,
+      35,
+      44
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2023-11-24",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "23069",
+    "date": "2023-08-29",
+    "day": "TUESDAY",
+    "numbers": [
+      21,
+      23,
+      32,
+      40,
+      49
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2023-11-28",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "23070",
+    "date": "2023-09-01",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      5,
+      35,
+      37,
+      43
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2023-12-01",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "23071",
+    "date": "2023-09-05",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      7,
+      24,
+      41,
+      48
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2023-12-05",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23072",
+    "date": "2023-09-08",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      20,
+      21,
+      26,
+      33
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2023-12-08",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23073",
+    "date": "2023-09-12",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      14,
+      36,
+      40,
+      42
+    ],
+    "stars": [
+      2,
+      11
+    ],
+    "deadlineDate": "2023-12-12",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23074",
+    "date": "2023-09-15",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      14,
+      21,
+      45,
+      48
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2023-12-15",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23075",
+    "date": "2023-09-19",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      15,
+      31,
+      41,
+      42
+    ],
+    "stars": [
+      2,
+      5
+    ],
+    "deadlineDate": "2023-12-19",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23076",
+    "date": "2023-09-22",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      23,
+      24,
+      34,
+      35
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2023-12-22",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23077",
+    "date": "2023-09-26",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      6,
+      14,
+      19,
+      23
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2023-12-26",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23078",
+    "date": "2023-09-29",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      11,
+      13,
+      21,
+      32
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2023-12-29",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23079",
+    "date": "2023-10-03",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      20,
+      22,
+      24,
+      45
+    ],
+    "stars": [
+      4,
+      5
+    ],
+    "deadlineDate": "2024-01-02",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23080",
+    "date": "2023-10-06",
+    "day": "FRIDAY",
+    "numbers": [
+      21,
+      29,
+      31,
+      34,
+      43
+    ],
+    "stars": [
+      2,
+      9
+    ],
+    "deadlineDate": "2024-01-05",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23081",
+    "date": "2023-10-10",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      20,
+      22,
+      33,
+      43
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2024-01-09",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23082",
+    "date": "2023-10-13",
+    "day": "FRIDAY",
+    "numbers": [
+      21,
+      26,
+      28,
+      40,
+      41
+    ],
+    "stars": [
+      2,
+      4
+    ],
+    "deadlineDate": "2024-01-12",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23083",
+    "date": "2023-10-17",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      17,
+      20,
+      35,
+      40
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2024-01-16",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23084",
+    "date": "2023-10-20",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      20,
+      28,
+      40,
+      45
+    ],
+    "stars": [
+      1,
+      5
+    ],
+    "deadlineDate": "2024-01-19",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23085",
+    "date": "2023-10-24",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      16,
+      18,
+      31,
+      34
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2024-01-23",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23086",
+    "date": "2023-10-27",
+    "day": "FRIDAY",
+    "numbers": [
+      29,
+      33,
+      35,
+      48,
+      49
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2024-01-26",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23087",
+    "date": "2023-10-31",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      7,
+      20,
+      40,
+      50
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2024-01-30",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23088",
+    "date": "2023-11-03",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      21,
+      31,
+      39,
+      47
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2024-02-02",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23089",
+    "date": "2023-11-07",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      10,
+      11,
+      30,
+      39
+    ],
+    "stars": [
+      4,
+      10
+    ],
+    "deadlineDate": "2024-02-06",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23090",
+    "date": "2023-11-10",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      21,
+      30,
+      38,
+      42
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2024-02-09",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23091",
+    "date": "2023-11-14",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      16,
+      36,
+      44,
+      50
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2024-02-13",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23092",
+    "date": "2023-11-17",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      24,
+      26,
+      46,
+      50
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2024-02-16",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23093",
+    "date": "2023-11-21",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      29,
+      34,
+      46,
+      47
+    ],
+    "stars": [
+      2,
+      3
+    ],
+    "deadlineDate": "2024-02-20",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "23094",
+    "date": "2023-11-24",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      20,
+      29,
+      39,
+      48
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2024-02-23",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "23095",
+    "date": "2023-11-28",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      16,
+      27,
+      33,
+      44
+    ],
+    "stars": [
+      7,
+      8
+    ],
+    "deadlineDate": "2024-02-27",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "23096",
+    "date": "2023-12-01",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      10,
+      14,
+      38,
+      50
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2024-03-01",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23097",
+    "date": "2023-12-05",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      6,
+      20,
+      24,
+      25
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2024-03-05",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23098",
+    "date": "2023-12-08",
+    "day": "FRIDAY",
+    "numbers": [
+      17,
+      30,
+      42,
+      48,
+      50
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2024-03-08",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23099",
+    "date": "2023-12-12",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      28,
+      37,
+      39,
+      43
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2024-03-12",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23100",
+    "date": "2023-12-15",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      13,
+      37,
+      38,
+      48
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2024-03-15",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "23101",
+    "date": "2023-12-19",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      20,
+      41,
+      43,
+      45
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2024-03-19",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "23102",
+    "date": "2023-12-22",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      14,
+      34,
+      44,
+      49
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2024-03-22",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "23103",
+    "date": "2023-12-26",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      27,
+      30,
+      35,
+      47
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2024-03-26",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "23104",
+    "date": "2023-12-29",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      3,
+      19,
+      36,
+      37
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2024-03-29",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24001",
+    "date": "2024-01-02",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      15,
+      18,
+      46,
+      49
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2024-04-02",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24002",
+    "date": "2024-01-05",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      7,
+      18,
+      39,
+      50
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2024-04-05",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24003",
+    "date": "2024-01-09",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      9,
+      12,
+      39,
+      40
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2024-04-09",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24004",
+    "date": "2024-01-12",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      17,
+      18,
+      45,
+      49
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2024-04-12",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24005",
+    "date": "2024-01-16",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      18,
+      21,
+      33,
+      45
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2024-04-16",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "24006",
+    "date": "2024-01-19",
+    "day": "FRIDAY",
+    "numbers": [
+      27,
+      28,
+      44,
+      48,
+      50
+    ],
+    "stars": [
+      7,
+      12
+    ],
+    "deadlineDate": "2024-04-19",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24007",
+    "date": "2024-01-23",
+    "day": "TUESDAY",
+    "numbers": [
+      14,
+      23,
+      39,
+      48,
+      50
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2024-04-23",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24008",
+    "date": "2024-01-26",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      19,
+      32,
+      41,
+      42
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2024-04-26",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24009",
+    "date": "2024-01-30",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      10,
+      19,
+      27,
+      30
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2024-04-30",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24010",
+    "date": "2024-02-02",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      20,
+      23,
+      27,
+      42
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2024-05-03",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24011",
+    "date": "2024-02-06",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      7,
+      21,
+      28,
+      45
+    ],
+    "stars": [
+      5,
+      11
+    ],
+    "deadlineDate": "2024-05-07",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24012",
+    "date": "2024-02-09",
+    "day": "FRIDAY",
+    "numbers": [
+      23,
+      24,
+      35,
+      37,
+      45
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2024-05-10",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24013",
+    "date": "2024-02-13",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      17,
+      18,
+      20,
+      46
+    ],
+    "stars": [
+      4,
+      9
+    ],
+    "deadlineDate": "2024-05-14",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24014",
+    "date": "2024-02-16",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      13,
+      14,
+      24,
+      26
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2024-05-17",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24015",
+    "date": "2024-02-20",
+    "day": "TUESDAY",
+    "numbers": [
+      23,
+      31,
+      37,
+      42,
+      48
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2024-05-21",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24016",
+    "date": "2024-02-23",
+    "day": "FRIDAY",
+    "numbers": [
+      24,
+      27,
+      28,
+      30,
+      49
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2024-05-24",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24017",
+    "date": "2024-02-27",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      4,
+      9,
+      12,
+      20
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2024-05-28",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24018",
+    "date": "2024-03-01",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      7,
+      19,
+      20,
+      34
+    ],
+    "stars": [
+      2,
+      4
+    ],
+    "deadlineDate": "2024-05-31",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24019",
+    "date": "2024-03-05",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      15,
+      17,
+      23,
+      36
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2024-06-04",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24020",
+    "date": "2024-03-08",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      11,
+      12,
+      16,
+      44
+    ],
+    "stars": [
+      4,
+      7
+    ],
+    "deadlineDate": "2024-06-07",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24021",
+    "date": "2024-03-12",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      19,
+      30,
+      38,
+      46
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2024-06-11",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24022",
+    "date": "2024-03-15",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      4,
+      31,
+      34,
+      40
+    ],
+    "stars": [
+      4,
+      5
+    ],
+    "deadlineDate": "2024-06-14",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "24023",
+    "date": "2024-03-19",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      16,
+      18,
+      20,
+      32
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2024-06-18",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24024",
+    "date": "2024-03-22",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      11,
+      23,
+      32,
+      44
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2024-06-21",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24025",
+    "date": "2024-03-26",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      13,
+      14,
+      26,
+      29
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2024-06-25",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24026",
+    "date": "2024-03-29",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      17,
+      35,
+      36,
+      49
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2024-06-28",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24027",
+    "date": "2024-04-02",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      23,
+      31,
+      36,
+      48
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2024-07-02",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24028",
+    "date": "2024-04-05",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      18,
+      26,
+      35,
+      37
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2024-07-05",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24029",
+    "date": "2024-04-09",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      23,
+      26,
+      27,
+      46
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2024-07-09",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "24030",
+    "date": "2024-04-12",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      3,
+      12,
+      16,
+      45
+    ],
+    "stars": [
+      2,
+      11
+    ],
+    "deadlineDate": "2024-07-12",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "24031",
+    "date": "2024-04-16",
+    "day": "TUESDAY",
+    "numbers": [
+      22,
+      29,
+      31,
+      39,
+      46
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2024-07-16",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "24032",
+    "date": "2024-04-19",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      20,
+      40,
+      44,
+      46
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2024-07-19",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "24033",
+    "date": "2024-04-23",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      9,
+      11,
+      32,
+      49
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2024-07-23",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "24034",
+    "date": "2024-04-26",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      20,
+      39,
+      40,
+      47
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2024-07-26",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "24035",
+    "date": "2024-04-30",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      22,
+      24,
+      33,
+      47
+    ],
+    "stars": [
+      1,
+      5
+    ],
+    "deadlineDate": "2024-07-30",
+    "cycleDrawNumber": 13
+  },
+  {
+    "drawId": "24036",
+    "date": "2024-05-03",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      9,
+      10,
+      30,
+      49
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2024-08-02",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24037",
+    "date": "2024-05-07",
+    "day": "TUESDAY",
+    "numbers": [
+      35,
+      36,
+      41,
+      42,
+      45
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2024-08-06",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24038",
+    "date": "2024-05-10",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      28,
+      29,
+      44,
+      48
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2024-08-09",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24039",
+    "date": "2024-05-14",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      8,
+      17,
+      28,
+      35
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2024-08-13",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24040",
+    "date": "2024-05-17",
+    "day": "FRIDAY",
+    "numbers": [
+      18,
+      31,
+      32,
+      41,
+      46
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2024-08-16",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24041",
+    "date": "2024-05-21",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      13,
+      14,
+      34,
+      48
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2024-08-20",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24042",
+    "date": "2024-05-24",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      12,
+      18,
+      22,
+      50
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2024-08-23",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24043",
+    "date": "2024-05-28",
+    "day": "TUESDAY",
+    "numbers": [
+      16,
+      18,
+      35,
+      36,
+      41
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2024-08-27",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24044",
+    "date": "2024-05-31",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      7,
+      16,
+      33,
+      34
+    ],
+    "stars": [
+      7,
+      8
+    ],
+    "deadlineDate": "2024-08-30",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24045",
+    "date": "2024-06-04",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      7,
+      9,
+      14,
+      43
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2024-09-03",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24046",
+    "date": "2024-06-07",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      16,
+      26,
+      30,
+      37
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2024-09-06",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "24047",
+    "date": "2024-06-11",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      15,
+      34,
+      45,
+      48
+    ],
+    "stars": [
+      7,
+      9
+    ],
+    "deadlineDate": "2024-09-10",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "24048",
+    "date": "2024-06-14",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      13,
+      16,
+      24,
+      32
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2024-09-13",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "24049",
+    "date": "2024-06-18",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      11,
+      33,
+      34,
+      36
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2024-09-17",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "24050",
+    "date": "2024-06-21",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      4,
+      7,
+      11,
+      17
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2024-09-20",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "24051",
+    "date": "2024-06-25",
+    "day": "TUESDAY",
+    "numbers": [
+      14,
+      16,
+      37,
+      45,
+      49
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2024-09-24",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "24052",
+    "date": "2024-06-28",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      16,
+      18,
+      22,
+      35
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2024-09-27",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24053",
+    "date": "2024-07-02",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      7,
+      34,
+      35,
+      46
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2024-10-01",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24054",
+    "date": "2024-07-05",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      13,
+      29,
+      31,
+      47
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2024-10-04",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24055",
+    "date": "2024-07-09",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      15,
+      19,
+      28,
+      39
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2024-10-08",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24056",
+    "date": "2024-07-12",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      18,
+      24,
+      25,
+      39
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2024-10-11",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24057",
+    "date": "2024-07-16",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      32,
+      35,
+      36,
+      39
+    ],
+    "stars": [
+      7,
+      8
+    ],
+    "deadlineDate": "2024-10-15",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24058",
+    "date": "2024-07-19",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      22,
+      35,
+      44,
+      48
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2024-10-18",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24059",
+    "date": "2024-07-23",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      8,
+      10,
+      16,
+      34
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2024-10-22",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24060",
+    "date": "2024-07-26",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      19,
+      23,
+      35,
+      37
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2024-10-25",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24061",
+    "date": "2024-07-30",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      25,
+      28,
+      37,
+      38
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2024-10-29",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24062",
+    "date": "2024-08-02",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      7,
+      12,
+      33,
+      46
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2024-11-01",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24063",
+    "date": "2024-08-06",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      18,
+      27,
+      41,
+      50
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2024-11-05",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24064",
+    "date": "2024-08-09",
+    "day": "FRIDAY",
+    "numbers": [
+      21,
+      23,
+      25,
+      33,
+      44
+    ],
+    "stars": [
+      4,
+      10
+    ],
+    "deadlineDate": "2024-11-08",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24065",
+    "date": "2024-08-13",
+    "day": "TUESDAY",
+    "numbers": [
+      15,
+      16,
+      39,
+      40,
+      47
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2024-11-12",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24066",
+    "date": "2024-08-16",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      17,
+      29,
+      45,
+      49
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2024-11-15",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24067",
+    "date": "2024-08-20",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      10,
+      13,
+      18,
+      26
+    ],
+    "stars": [
+      3,
+      12
+    ],
+    "deadlineDate": "2024-11-19",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "24068",
+    "date": "2024-08-23",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      15,
+      24,
+      47,
+      50
+    ],
+    "stars": [
+      8,
+      9
+    ],
+    "deadlineDate": "2024-11-22",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "24069",
+    "date": "2024-08-27",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      8,
+      11,
+      42,
+      47
+    ],
+    "stars": [
+      4,
+      11
+    ],
+    "deadlineDate": "2024-11-26",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "24070",
+    "date": "2024-08-30",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      24,
+      27,
+      33,
+      42
+    ],
+    "stars": [
+      4,
+      6
+    ],
+    "deadlineDate": "2024-11-29",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "24071",
+    "date": "2024-09-03",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      9,
+      11,
+      16,
+      45
+    ],
+    "stars": [
+      2,
+      5
+    ],
+    "deadlineDate": "2024-12-03",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "24072",
+    "date": "2024-09-06",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      14,
+      34,
+      41,
+      47
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2024-12-06",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "24073",
+    "date": "2024-09-10",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      29,
+      46,
+      47,
+      48
+    ],
+    "stars": [
+      2,
+      9
+    ],
+    "deadlineDate": "2024-12-10",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24074",
+    "date": "2024-09-13",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      15,
+      17,
+      31,
+      42
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2024-12-13",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24075",
+    "date": "2024-09-17",
+    "day": "TUESDAY",
+    "numbers": [
+      20,
+      30,
+      32,
+      41,
+      44
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2024-12-17",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24076",
+    "date": "2024-09-20",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      25,
+      29,
+      34,
+      37
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2024-12-20",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24077",
+    "date": "2024-09-24",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      20,
+      21,
+      36,
+      49
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2024-12-24",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24078",
+    "date": "2024-09-27",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      20,
+      21,
+      27,
+      38
+    ],
+    "stars": [
+      5,
+      12
+    ],
+    "deadlineDate": "2024-12-27",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24079",
+    "date": "2024-10-01",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      22,
+      29,
+      41,
+      42
+    ],
+    "stars": [
+      9,
+      11
+    ],
+    "deadlineDate": "2024-12-31",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "24080",
+    "date": "2024-10-04",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      8,
+      16,
+      17,
+      20
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2025-01-03",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "24081",
+    "date": "2024-10-08",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      14,
+      19,
+      34,
+      40
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2025-01-07",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24082",
+    "date": "2024-10-11",
+    "day": "FRIDAY",
+    "numbers": [
+      16,
+      23,
+      32,
+      46,
+      49
+    ],
+    "stars": [
+      4,
+      5
+    ],
+    "deadlineDate": "2025-01-10",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24083",
+    "date": "2024-10-15",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      15,
+      32,
+      36,
+      48
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2025-01-14",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24084",
+    "date": "2024-10-18",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      15,
+      23,
+      30,
+      39
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2025-01-17",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24085",
+    "date": "2024-10-22",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      13,
+      27,
+      30,
+      46
+    ],
+    "stars": [
+      1,
+      2
+    ],
+    "deadlineDate": "2025-01-21",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24086",
+    "date": "2024-10-25",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      17,
+      20,
+      25,
+      45
+    ],
+    "stars": [
+      8,
+      9
+    ],
+    "deadlineDate": "2025-01-24",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24087",
+    "date": "2024-10-29",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      2,
+      19,
+      30,
+      45
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2025-01-28",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "24088",
+    "date": "2024-11-01",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      33,
+      38,
+      44,
+      50
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2025-01-31",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "24089",
+    "date": "2024-11-05",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      8,
+      19,
+      37,
+      50
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2025-02-04",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "24090",
+    "date": "2024-11-08",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      33,
+      35,
+      42,
+      48
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2025-02-07",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "24091",
+    "date": "2024-11-12",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      11,
+      12,
+      22,
+      50
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2025-02-11",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "24092",
+    "date": "2024-11-15",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      8,
+      34,
+      39,
+      44
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2025-02-14",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "24093",
+    "date": "2024-11-19",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      13,
+      20,
+      28,
+      49
+    ],
+    "stars": [
+      7,
+      12
+    ],
+    "deadlineDate": "2025-02-18",
+    "cycleDrawNumber": 13
+  },
+  {
+    "drawId": "24094",
+    "date": "2024-11-22",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      11,
+      12,
+      29,
+      31
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2025-02-21",
+    "cycleDrawNumber": 14
+  },
+  {
+    "drawId": "24095",
+    "date": "2024-11-26",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      11,
+      25,
+      31,
+      40
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2025-02-25",
+    "cycleDrawNumber": 15
+  },
+  {
+    "drawId": "24096",
+    "date": "2024-11-29",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      17,
+      18,
+      29,
+      43
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2025-02-28",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24097",
+    "date": "2024-12-03",
+    "day": "TUESDAY",
+    "numbers": [
+      23,
+      25,
+      34,
+      46,
+      47
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2025-03-04",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24098",
+    "date": "2024-12-06",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      25,
+      39,
+      44,
+      47
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2025-03-07",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24099",
+    "date": "2024-12-10",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      24,
+      25,
+      29,
+      47
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2025-03-11",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "24100",
+    "date": "2024-12-13",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      15,
+      25,
+      42,
+      50
+    ],
+    "stars": [
+      4,
+      10
+    ],
+    "deadlineDate": "2025-03-14",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "24101",
+    "date": "2024-12-17",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      3,
+      4,
+      21,
+      29
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2025-03-18",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "24102",
+    "date": "2024-12-20",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      14,
+      21,
+      33,
+      50
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2025-03-21",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "24103",
+    "date": "2024-12-24",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      10,
+      16,
+      23,
+      24
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2025-03-25",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "24104",
+    "date": "2024-12-27",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      22,
+      27,
+      33,
+      45
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2025-03-28",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "24105",
+    "date": "2024-12-31",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      24,
+      26,
+      28,
+      33
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2025-04-01",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25001",
+    "date": "2025-01-03",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      19,
+      29,
+      35,
+      37
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2025-04-04",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25002",
+    "date": "2025-01-07",
+    "day": "TUESDAY",
+    "numbers": [
+      20,
+      33,
+      35,
+      41,
+      47
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2025-04-08",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25003",
+    "date": "2025-01-10",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      27,
+      36,
+      37,
+      42
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2025-04-11",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25004",
+    "date": "2025-01-14",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      20,
+      29,
+      41,
+      48
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2025-04-15",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "25005",
+    "date": "2025-01-17",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      15,
+      24,
+      35,
+      42
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2025-04-18",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "25006",
+    "date": "2025-01-21",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      8,
+      14,
+      27,
+      41
+    ],
+    "stars": [
+      4,
+      5
+    ],
+    "deadlineDate": "2025-04-22",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "25007",
+    "date": "2025-01-24",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      11,
+      19,
+      30,
+      49
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2025-04-25",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "25008",
+    "date": "2025-01-28",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      37,
+      41,
+      42,
+      49
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2025-04-29",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25009",
+    "date": "2025-01-31",
+    "day": "FRIDAY",
+    "numbers": [
+      22,
+      30,
+      41,
+      44,
+      49
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2025-05-02",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25010",
+    "date": "2025-02-04",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      4,
+      29,
+      39,
+      43
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2025-05-06",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25011",
+    "date": "2025-02-07",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      23,
+      24,
+      29,
+      45
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2025-05-09",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25012",
+    "date": "2025-02-11",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      21,
+      36,
+      41,
+      46
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2025-05-13",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "25013",
+    "date": "2025-02-14",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      14,
+      31,
+      36,
+      38
+    ],
+    "stars": [
+      3,
+      10
+    ],
+    "deadlineDate": "2025-05-16",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "25014",
+    "date": "2025-02-18",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      14,
+      25,
+      26,
+      40
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2025-05-20",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25015",
+    "date": "2025-02-21",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      3,
+      11,
+      20,
+      43
+    ],
+    "stars": [
+      2,
+      11
+    ],
+    "deadlineDate": "2025-05-23",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25016",
+    "date": "2025-02-25",
+    "day": "TUESDAY",
+    "numbers": [
+      17,
+      22,
+      23,
+      24,
+      44
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2025-05-27",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25017",
+    "date": "2025-02-28",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      16,
+      31,
+      43,
+      46
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2025-05-30",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25018",
+    "date": "2025-03-04",
+    "day": "TUESDAY",
+    "numbers": [
+      15,
+      20,
+      29,
+      35,
+      42
+    ],
+    "stars": [
+      2,
+      9
+    ],
+    "deadlineDate": "2025-06-03",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25019",
+    "date": "2025-03-07",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      10,
+      27,
+      32,
+      48
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2025-06-06",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25020",
+    "date": "2025-03-11",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      36,
+      37,
+      42,
+      47
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2025-06-10",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25021",
+    "date": "2025-03-14",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      10,
+      33,
+      35,
+      49
+    ],
+    "stars": [
+      2,
+      9
+    ],
+    "deadlineDate": "2025-06-13",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25022",
+    "date": "2025-03-18",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      9,
+      35,
+      46,
+      50
+    ],
+    "stars": [
+      8,
+      11
+    ],
+    "deadlineDate": "2025-06-17",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "25023",
+    "date": "2025-03-21",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      17,
+      18,
+      21,
+      50
+    ],
+    "stars": [
+      5,
+      12
+    ],
+    "deadlineDate": "2025-06-20",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "25024",
+    "date": "2025-03-25",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      3,
+      18,
+      33,
+      36
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2025-06-24",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "25025",
+    "date": "2025-03-28",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      21,
+      30,
+      42,
+      45
+    ],
+    "stars": [
+      1,
+      9
+    ],
+    "deadlineDate": "2025-06-27",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "25026",
+    "date": "2025-04-01",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      24,
+      30,
+      46,
+      49
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2025-07-01",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25027",
+    "date": "2025-04-04",
+    "day": "FRIDAY",
+    "numbers": [
+      27,
+      39,
+      41,
+      45,
+      50
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2025-07-04",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25028",
+    "date": "2025-04-08",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      14,
+      15,
+      48,
+      49
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2025-07-08",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25029",
+    "date": "2025-04-11",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      28,
+      34,
+      46,
+      49
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2025-07-11",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25030",
+    "date": "2025-04-15",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      31,
+      33,
+      38,
+      44
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2025-07-15",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25031",
+    "date": "2025-04-18",
+    "day": "FRIDAY",
+    "numbers": [
+      20,
+      27,
+      35,
+      39,
+      48
+    ],
+    "stars": [
+      3,
+      8
+    ],
+    "deadlineDate": "2025-07-18",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25032",
+    "date": "2025-04-22",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      28,
+      33,
+      37,
+      47
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2025-07-22",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "25033",
+    "date": "2025-04-25",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      22,
+      32,
+      39,
+      41
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2025-07-25",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "25034",
+    "date": "2025-04-29",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      9,
+      24,
+      30,
+      41
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2025-07-29",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "25035",
+    "date": "2025-05-02",
+    "day": "FRIDAY",
+    "numbers": [
+      3,
+      5,
+      19,
+      21,
+      49
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2025-08-01",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "25036",
+    "date": "2025-05-06",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      23,
+      24,
+      47,
+      48
+    ],
+    "stars": [
+      4,
+      9
+    ],
+    "deadlineDate": "2025-08-05",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "25037",
+    "date": "2025-05-09",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      18,
+      25,
+      29,
+      47
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2025-08-08",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "25038",
+    "date": "2025-05-13",
+    "day": "TUESDAY",
+    "numbers": [
+      9,
+      19,
+      44,
+      47,
+      50
+    ],
+    "stars": [
+      2,
+      9
+    ],
+    "deadlineDate": "2025-08-12",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "25039",
+    "date": "2025-05-16",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      9,
+      25,
+      37,
+      46
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2025-08-15",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "25040",
+    "date": "2025-05-20",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      8,
+      13,
+      29,
+      47
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2025-08-19",
+    "cycleDrawNumber": 13
+  },
+  {
+    "drawId": "25041",
+    "date": "2025-05-23",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      29,
+      43,
+      46,
+      49
+    ],
+    "stars": [
+      7,
+      12
+    ],
+    "deadlineDate": "2025-08-22",
+    "cycleDrawNumber": 14
+  },
+  {
+    "drawId": "25042",
+    "date": "2025-05-27",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      30,
+      38,
+      40,
+      41
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2025-08-26",
+    "cycleDrawNumber": 15
+  },
+  {
+    "drawId": "25043",
+    "date": "2025-05-30",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      7,
+      14,
+      33,
+      36
+    ],
+    "stars": [
+      1,
+      5
+    ],
+    "deadlineDate": "2025-08-29",
+    "cycleDrawNumber": 16
+  },
+  {
+    "drawId": "25044",
+    "date": "2025-06-03",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      15,
+      38,
+      47,
+      48
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2025-09-02",
+    "cycleDrawNumber": 17
+  },
+  {
+    "drawId": "25045",
+    "date": "2025-06-06",
+    "day": "FRIDAY",
+    "numbers": [
+      20,
+      21,
+      29,
+      30,
+      35
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2025-09-05",
+    "cycleDrawNumber": 18
+  },
+  {
+    "drawId": "25046",
+    "date": "2025-06-10",
+    "day": "TUESDAY",
+    "numbers": [
+      19,
+      36,
+      39,
+      40,
+      45
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2025-09-09",
+    "cycleDrawNumber": 19
+  },
+  {
+    "drawId": "25047",
+    "date": "2025-06-13",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      28,
+      40,
+      43,
+      45
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2025-09-12",
+    "cycleDrawNumber": 20
+  },
+  {
+    "drawId": "25048",
+    "date": "2025-06-17",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      22,
+      23,
+      44,
+      49
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2025-09-16",
+    "cycleDrawNumber": 21
+  },
+  {
+    "drawId": "25049",
+    "date": "2025-06-20",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      8,
+      24,
+      37,
+      47
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2025-09-19",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25050",
+    "date": "2025-06-24",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      16,
+      21,
+      23,
+      39
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2025-09-23",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25051",
+    "date": "2025-06-27",
+    "day": "FRIDAY",
+    "numbers": [
+      19,
+      27,
+      36,
+      45,
+      49
+    ],
+    "stars": [
+      7,
+      10
+    ],
+    "deadlineDate": "2025-09-26",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25052",
+    "date": "2025-07-01",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      17,
+      28,
+      32,
+      34
+    ],
+    "stars": [
+      7,
+      8
+    ],
+    "deadlineDate": "2025-09-30",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25053",
+    "date": "2025-07-04",
+    "day": "FRIDAY",
+    "numbers": [
+      19,
+      29,
+      42,
+      45,
+      48
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2025-10-03",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "25054",
+    "date": "2025-07-08",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      8,
+      9,
+      18,
+      50
+    ],
+    "stars": [
+      1,
+      5
+    ],
+    "deadlineDate": "2025-10-07",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "25055",
+    "date": "2025-07-11",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      23,
+      24,
+      45,
+      49
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2025-10-10",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "25056",
+    "date": "2025-07-15",
+    "day": "TUESDAY",
+    "numbers": [
+      24,
+      38,
+      41,
+      45,
+      49
+    ],
+    "stars": [
+      1,
+      6
+    ],
+    "deadlineDate": "2025-10-14",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "25057",
+    "date": "2025-07-18",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      19,
+      25,
+      42,
+      45
+    ],
+    "stars": [
+      2,
+      9
+    ],
+    "deadlineDate": "2025-10-17",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "25058",
+    "date": "2025-07-22",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      15,
+      26,
+      33,
+      41
+    ],
+    "stars": [
+      9,
+      10
+    ],
+    "deadlineDate": "2025-10-21",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "25059",
+    "date": "2025-07-25",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      7,
+      23,
+      32,
+      36
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2025-10-24",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "25060",
+    "date": "2025-07-29",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      6,
+      42,
+      44,
+      46
+    ],
+    "stars": [
+      4,
+      8
+    ],
+    "deadlineDate": "2025-10-28",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "25061",
+    "date": "2025-08-01",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      16,
+      25,
+      29,
+      30
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2025-10-31",
+    "cycleDrawNumber": 13
+  },
+  {
+    "drawId": "25062",
+    "date": "2025-08-05",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      3,
+      5,
+      42,
+      47
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2025-11-04",
+    "cycleDrawNumber": 14
+  },
+  {
+    "drawId": "25063",
+    "date": "2025-08-08",
+    "day": "FRIDAY",
+    "numbers": [
+      2,
+      12,
+      19,
+      34,
+      44
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2025-11-07",
+    "cycleDrawNumber": 15
+  },
+  {
+    "drawId": "25064",
+    "date": "2025-08-12",
+    "day": "TUESDAY",
+    "numbers": [
+      18,
+      28,
+      42,
+      46,
+      48
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2025-11-11",
+    "cycleDrawNumber": 16
+  },
+  {
+    "drawId": "25065",
+    "date": "2025-08-15",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      30,
+      35,
+      36,
+      40
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2025-11-14",
+    "cycleDrawNumber": 17
+  },
+  {
+    "drawId": "25066",
+    "date": "2025-08-19",
+    "day": "TUESDAY",
+    "numbers": [
+      24,
+      31,
+      34,
+      41,
+      43
+    ],
+    "stars": [
+      6,
+      8
+    ],
+    "deadlineDate": "2025-11-18",
+    "cycleDrawNumber": 18
+  },
+  {
+    "drawId": "25067",
+    "date": "2025-08-22",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      9,
+      12,
+      30,
+      39
+    ],
+    "stars": [
+      4,
+      10
+    ],
+    "deadlineDate": "2025-11-21",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25068",
+    "date": "2025-08-26",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      14,
+      38,
+      42,
+      45
+    ],
+    "stars": [
+      10,
+      11
+    ],
+    "deadlineDate": "2025-11-25",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25069",
+    "date": "2025-08-29",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      9,
+      10,
+      13,
+      37
+    ],
+    "stars": [
+      1,
+      7
+    ],
+    "deadlineDate": "2025-11-28",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25070",
+    "date": "2025-09-02",
+    "day": "TUESDAY",
+    "numbers": [
+      13,
+      30,
+      31,
+      32,
+      36
+    ],
+    "stars": [
+      1,
+      12
+    ],
+    "deadlineDate": "2025-12-02",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25071",
+    "date": "2025-09-05",
+    "day": "FRIDAY",
+    "numbers": [
+      27,
+      30,
+      31,
+      41,
+      43
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2025-12-05",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "25072",
+    "date": "2025-09-09",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      13,
+      24,
+      39,
+      40
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2025-12-09",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25073",
+    "date": "2025-09-12",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      10,
+      23,
+      31,
+      37
+    ],
+    "stars": [
+      3,
+      11
+    ],
+    "deadlineDate": "2025-12-12",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25074",
+    "date": "2025-09-16",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      9,
+      13,
+      35,
+      40
+    ],
+    "stars": [
+      5,
+      6
+    ],
+    "deadlineDate": "2025-12-16",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25075",
+    "date": "2025-09-19",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      10,
+      26,
+      32,
+      42
+    ],
+    "stars": [
+      9,
+      12
+    ],
+    "deadlineDate": "2025-12-19",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25076",
+    "date": "2025-09-23",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      13,
+      24,
+      29,
+      33
+    ],
+    "stars": [
+      2,
+      5
+    ],
+    "deadlineDate": "2025-12-23",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "25077",
+    "date": "2025-09-26",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      17,
+      25,
+      28,
+      44
+    ],
+    "stars": [
+      5,
+      11
+    ],
+    "deadlineDate": "2025-12-26",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "25078",
+    "date": "2025-09-30",
+    "day": "TUESDAY",
+    "numbers": [
+      3,
+      8,
+      15,
+      17,
+      48
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2025-12-30",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25079",
+    "date": "2025-10-03",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      12,
+      18,
+      25,
+      41
+    ],
+    "stars": [
+      2,
+      6
+    ],
+    "deadlineDate": "2026-01-02",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25080",
+    "date": "2025-10-07",
+    "day": "TUESDAY",
+    "numbers": [
+      24,
+      39,
+      42,
+      43,
+      48
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2026-01-06",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25081",
+    "date": "2025-10-10",
+    "day": "FRIDAY",
+    "numbers": [
+      6,
+      7,
+      17,
+      20,
+      21
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2026-01-09",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25082",
+    "date": "2025-10-14",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      8,
+      14,
+      16,
+      18
+    ],
+    "stars": [
+      3,
+      10
+    ],
+    "deadlineDate": "2026-01-13",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25083",
+    "date": "2025-10-17",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      35,
+      39,
+      44,
+      47
+    ],
+    "stars": [
+      3,
+      5
+    ],
+    "deadlineDate": "2026-01-16",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25084",
+    "date": "2025-10-21",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      24,
+      29,
+      40,
+      42
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2026-01-20",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25085",
+    "date": "2025-10-24",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      8,
+      25,
+      31,
+      45
+    ],
+    "stars": [
+      7,
+      12
+    ],
+    "deadlineDate": "2026-01-23",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25086",
+    "date": "2025-10-28",
+    "day": "TUESDAY",
+    "numbers": [
+      7,
+      8,
+      24,
+      35,
+      49
+    ],
+    "stars": [
+      2,
+      12
+    ],
+    "deadlineDate": "2026-01-27",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "25087",
+    "date": "2025-10-31",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      14,
+      38,
+      43,
+      45
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2026-01-30",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "25088",
+    "date": "2025-11-04",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      9,
+      25,
+      28,
+      45
+    ],
+    "stars": [
+      1,
+      4
+    ],
+    "deadlineDate": "2026-02-03",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "25089",
+    "date": "2025-11-07",
+    "day": "FRIDAY",
+    "numbers": [
+      11,
+      21,
+      39,
+      40,
+      43
+    ],
+    "stars": [
+      2,
+      8
+    ],
+    "deadlineDate": "2026-02-06",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "25090",
+    "date": "2025-11-11",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      22,
+      32,
+      36,
+      47
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2026-02-10",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "25091",
+    "date": "2025-11-14",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      26,
+      27,
+      45,
+      48
+    ],
+    "stars": [
+      8,
+      9
+    ],
+    "deadlineDate": "2026-02-13",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "25092",
+    "date": "2025-11-18",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      4,
+      15,
+      21,
+      48
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2026-02-17",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "25093",
+    "date": "2025-11-21",
+    "day": "FRIDAY",
+    "numbers": [
+      17,
+      19,
+      29,
+      35,
+      48
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2026-02-20",
+    "cycleDrawNumber": 12
+  },
+  {
+    "drawId": "25094",
+    "date": "2025-11-25",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      11,
+      17,
+      35,
+      44
+    ],
+    "stars": [
+      3,
+      7
+    ],
+    "deadlineDate": "2026-02-24",
+    "cycleDrawNumber": 13
+  },
+  {
+    "drawId": "25095",
+    "date": "2025-11-28",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      29,
+      33,
+      39,
+      42
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2026-02-27",
+    "cycleDrawNumber": 14
+  },
+  {
+    "drawId": "25096",
+    "date": "2025-12-02",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      13,
+      14,
+      20,
+      41
+    ],
+    "stars": [
+      6,
+      12
+    ],
+    "deadlineDate": "2026-03-03",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25097",
+    "date": "2025-12-05",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      15,
+      25,
+      34,
+      46
+    ],
+    "stars": [
+      8,
+      12
+    ],
+    "deadlineDate": "2026-03-06",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25098",
+    "date": "2025-12-09",
+    "day": "TUESDAY",
+    "numbers": [
+      2,
+      8,
+      13,
+      29,
+      49
+    ],
+    "stars": [
+      2,
+      11
+    ],
+    "deadlineDate": "2026-03-10",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25099",
+    "date": "2025-12-12",
+    "day": "FRIDAY",
+    "numbers": [
+      7,
+      25,
+      30,
+      37,
+      41
+    ],
+    "stars": [
+      5,
+      11
+    ],
+    "deadlineDate": "2026-03-13",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25100",
+    "date": "2025-12-16",
+    "day": "TUESDAY",
+    "numbers": [
+      14,
+      16,
+      40,
+      41,
+      44
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2026-03-17",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "25101",
+    "date": "2025-12-19",
+    "day": "FRIDAY",
+    "numbers": [
+      17,
+      21,
+      39,
+      43,
+      44
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2026-03-20",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "25102",
+    "date": "2025-12-23",
+    "day": "TUESDAY",
+    "numbers": [
+      8,
+      26,
+      27,
+      29,
+      44
+    ],
+    "stars": [
+      11,
+      12
+    ],
+    "deadlineDate": "2026-03-24",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "25103",
+    "date": "2025-12-26",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      22,
+      32,
+      36,
+      48
+    ],
+    "stars": [
+      3,
+      4
+    ],
+    "deadlineDate": "2026-03-27",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "25104",
+    "date": "2025-12-30",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      26,
+      29,
+      34,
+      44
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2026-03-31",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26001",
+    "date": "2026-01-02",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      27,
+      42,
+      44,
+      46
+    ],
+    "stars": [
+      1,
+      10
+    ],
+    "deadlineDate": "2026-04-03",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26002",
+    "date": "2026-01-06",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      14,
+      17,
+      18,
+      31
+    ],
+    "stars": [
+      10,
+      12
+    ],
+    "deadlineDate": "2026-04-07",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26003",
+    "date": "2026-01-09",
+    "day": "FRIDAY",
+    "numbers": [
+      1,
+      7,
+      10,
+      26,
+      34
+    ],
+    "stars": [
+      2,
+      4
+    ],
+    "deadlineDate": "2026-04-10",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26004",
+    "date": "2026-01-13",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      10,
+      18,
+      44,
+      47
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2026-04-14",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "26005",
+    "date": "2026-01-16",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      17,
+      24,
+      29,
+      50
+    ],
+    "stars": [
+      5,
+      10
+    ],
+    "deadlineDate": "2026-04-17",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26006",
+    "date": "2026-01-20",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      18,
+      19,
+      22,
+      50
+    ],
+    "stars": [
+      1,
+      11
+    ],
+    "deadlineDate": "2026-04-21",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "26007",
+    "date": "2026-01-23",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      5,
+      13,
+      21,
+      42
+    ],
+    "stars": [
+      3,
+      10
+    ],
+    "deadlineDate": "2026-04-24",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "26008",
+    "date": "2026-01-27",
+    "day": "TUESDAY",
+    "numbers": [
+      4,
+      23,
+      42,
+      43,
+      47
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2026-04-28",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "26009",
+    "date": "2026-01-30",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      18,
+      31,
+      35,
+      46
+    ],
+    "stars": [
+      7,
+      11
+    ],
+    "deadlineDate": "2026-05-01",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "26010",
+    "date": "2026-02-03",
+    "day": "TUESDAY",
+    "numbers": [
+      26,
+      27,
+      28,
+      34,
+      37
+    ],
+    "stars": [
+      4,
+      9
+    ],
+    "deadlineDate": "2026-05-05",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26011",
+    "date": "2026-02-06",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      13,
+      20,
+      23,
+      24
+    ],
+    "stars": [
+      6,
+      11
+    ],
+    "deadlineDate": "2026-05-08",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26012",
+    "date": "2026-02-10",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      17,
+      19,
+      34,
+      42
+    ],
+    "stars": [
+      5,
+      8
+    ],
+    "deadlineDate": "2026-05-12",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26013",
+    "date": "2026-02-13",
+    "day": "FRIDAY",
+    "numbers": [
+      9,
+      13,
+      31,
+      37,
+      40
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2026-05-15",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26014",
+    "date": "2026-02-17",
+    "day": "TUESDAY",
+    "numbers": [
+      1,
+      4,
+      6,
+      10,
+      41
+    ],
+    "stars": [
+      5,
+      12
+    ],
+    "deadlineDate": "2026-05-19",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "26015",
+    "date": "2026-02-20",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      24,
+      28,
+      33,
+      35
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2026-05-22",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26016",
+    "date": "2026-02-24",
+    "day": "TUESDAY",
+    "numbers": [
+      10,
+      27,
+      40,
+      43,
+      47
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2026-05-26",
+    "cycleDrawNumber": 7
+  },
+  {
+    "drawId": "26017",
+    "date": "2026-02-27",
+    "day": "FRIDAY",
+    "numbers": [
+      14,
+      24,
+      27,
+      39,
+      42
+    ],
+    "stars": [
+      6,
+      10
+    ],
+    "deadlineDate": "2026-05-29",
+    "cycleDrawNumber": 8
+  },
+  {
+    "drawId": "26018",
+    "date": "2026-03-03",
+    "day": "TUESDAY",
+    "numbers": [
+      6,
+      7,
+      24,
+      34,
+      50
+    ],
+    "stars": [
+      5,
+      7
+    ],
+    "deadlineDate": "2026-06-02",
+    "cycleDrawNumber": 9
+  },
+  {
+    "drawId": "26019",
+    "date": "2026-03-06",
+    "day": "FRIDAY",
+    "numbers": [
+      15,
+      16,
+      19,
+      28,
+      37
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2026-06-05",
+    "cycleDrawNumber": 10
+  },
+  {
+    "drawId": "26020",
+    "date": "2026-03-10",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      14,
+      27,
+      44,
+      50
+    ],
+    "stars": [
+      4,
+      12
+    ],
+    "deadlineDate": "2026-06-09",
+    "cycleDrawNumber": 11
+  },
+  {
+    "drawId": "26021",
+    "date": "2026-03-13",
+    "day": "FRIDAY",
+    "numbers": [
+      13,
+      17,
+      26,
+      41,
+      48
+    ],
+    "stars": [
+      4,
+      10
+    ],
+    "deadlineDate": "2026-06-12",
+    "cycleDrawNumber": 1
+  },
+  {
+    "drawId": "26022",
+    "date": "2026-03-17",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      17,
+      28,
+      33,
+      41
+    ],
+    "stars": [
+      3,
+      9
+    ],
+    "deadlineDate": "2026-06-16",
+    "cycleDrawNumber": 2
+  },
+  {
+    "drawId": "26023",
+    "date": "2026-03-20",
+    "day": "FRIDAY",
+    "numbers": [
+      5,
+      12,
+      16,
+      37,
+      46
+    ],
+    "stars": [
+      8,
+      10
+    ],
+    "deadlineDate": "2026-06-19",
+    "cycleDrawNumber": 3
+  },
+  {
+    "drawId": "26024",
+    "date": "2026-03-24",
+    "day": "TUESDAY",
+    "numbers": [
+      12,
+      16,
+      17,
+      18,
+      27
+    ],
+    "stars": [
+      1,
+      3
+    ],
+    "deadlineDate": "2026-06-23",
+    "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26025",
+    "date": "2026-03-27",
+    "day": "FRIDAY",
+    "numbers": [
+      4,
+      10,
+      43,
+      44,
+      48
+    ],
+    "stars": [
+      2,
+      4
+    ],
+    "deadlineDate": "2026-06-26",
+    "cycleDrawNumber": 5
+  },
+  {
+    "drawId": "26026",
+    "date": "2026-03-31",
+    "day": "TUESDAY",
+    "numbers": [
+      5,
+      8,
+      10,
+      33,
+      38
+    ],
+    "stars": [
+      2,
+      7
+    ],
+    "deadlineDate": "2026-06-30",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26027",
+    "date": "2026-04-03",
+    "day": "FRIDAY",
+    "numbers": [
+      8,
+      27,
+      29,
+      46,
+      49
+    ],
+    "stars": [
+      2,
+      10
+    ],
+    "deadlineDate": "2026-06-30",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26028",
+    "date": "2026-04-07",
+    "day": "TUESDAY",
+    "numbers": [
+      11,
+      14,
+      19,
+      36,
+      49
+    ],
+    "stars": [
+      6,
+      7
+    ],
+    "deadlineDate": "2026-06-30",
+    "cycleDrawNumber": 6
+  },
+  {
+    "drawId": "26029",
+    "date": "2026-04-10",
+    "day": "FRIDAY",
+    "numbers": [
+      10,
+      13,
+      14,
+      38,
+      41
+    ],
+    "stars": [
+      6,
+      9
+    ],
+    "deadlineDate": "2026-06-30",
+    "cycleDrawNumber": 6
+  }
+]
