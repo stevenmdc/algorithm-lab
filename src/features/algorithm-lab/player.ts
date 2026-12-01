@@ -8,8 +8,9 @@ import {
   type Split,
 } from "./algorithms/types.ts";
 
-export const playbackSpeeds = [0.5, 1, 2, 4] as const;
+export const playbackSpeeds = [0.25, 0.5, 1, 2] as const;
 export type PlaybackSpeed = (typeof playbackSpeeds)[number];
+export const defaultPlaybackSpeed = 0.5;
 
 export type Playback = {
   status: "idle" | "running" | "completed" | "cancelled" | "error";
@@ -87,7 +88,7 @@ export function createPlayer() {
   let state = initial(session);
   let trace: AlgorithmTrace | undefined;
   let timer: ReturnType<typeof setTimeout> | undefined;
-  let speed: PlaybackSpeed = 1;
+  let speed: PlaybackSpeed = defaultPlaybackSpeed;
   let updateRate: (() => void) | undefined;
   const listeners = new Set<() => void>();
   function publish(next: Playback) {

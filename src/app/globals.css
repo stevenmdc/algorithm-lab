@@ -881,16 +881,16 @@ select:focus-visible,
   height: 12px;
 }
 .controls {
+  --speed-toggle-width: 72px;
   display: grid;
-  justify-items: center;
-  justify-self: center;
+  grid-template-columns: minmax(var(--speed-toggle-width), 1fr) minmax(0, 192px) minmax(var(--speed-toggle-width), 1fr);
+  align-items: center;
   gap: 8px;
-  width: 192px;
-  max-width: 100%;
 }
 .run-actions {
+  grid-column: 2;
   display: flex;
-  width: 100%;
+  min-width: 0;
   gap: 6px;
 }
 .generate,
@@ -921,46 +921,68 @@ select:focus-visible,
 .skip:hover {
   color: var(--ink);
 }
-.speed-picker {
-  display: flex;
+.speed-toggle {
+  grid-column: 1;
+  justify-self: end;
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 2px;
-  width: 100%;
-  margin: 0;
-  padding: 3px;
-  border: 1px solid var(--line);
+  justify-content: center;
+  gap: 5px;
+  width: var(--speed-toggle-width);
+  min-height: 41px;
+  padding-inline: 8px;
+  border: 1px solid var(--line-strong);
   border-radius: 7px;
   background: var(--canvas);
-  color: var(--muted);
+  color: var(--accent);
+  font: 600 11px var(--mono);
 }
-.speed-picker > svg {
-  flex: none;
-  margin-inline: 5px 3px;
+.speed-toggle:hover,
+.speed-toggle:has(+ .speed-picker:popover-open) {
+  background: var(--accent-soft);
 }
-.speed-picker label {
-  flex: 1;
-  cursor: pointer;
+.speed-picker {
+  position: fixed;
+  inset: auto 0 16px;
+  width: max-content;
+  margin: 0 auto;
+  padding: 5px;
+  border: 1px solid var(--line-strong);
+  border-radius: 9px;
+  background: var(--panel);
+  box-shadow: 0 8px 20px var(--popover-shadow);
 }
-.speed-picker label span {
-  display: grid;
-  place-items: center;
-  min-height: 26px;
+.speed-picker:popover-open {
+  display: flex;
+  gap: 3px;
+}
+@supports (position-area: top span-right) {
+  .speed-picker {
+    position-area: top span-right;
+    position-try-fallbacks: flip-block;
+    justify-self: start;
+    inset: auto;
+    margin: 0 0 8px;
+  }
+}
+.speed-picker button {
+  min-width: 42px;
+  min-height: 36px;
   border: 1px solid transparent;
-  border-radius: 4px;
+  border-radius: 5px;
+  color: var(--muted);
   font: 11px var(--mono);
   white-space: nowrap;
 }
-.speed-picker label:hover span {
+.speed-picker button:hover {
   color: var(--ink);
 }
-.speed-picker input:checked + span {
+.speed-picker button[aria-pressed="true"] {
   border-color: var(--accent-line);
   background: var(--accent-soft);
   color: var(--accent);
 }
-.speed-picker input:focus-visible + span {
-  outline: 2px solid var(--accent);
+.speed-picker button:focus-visible {
   outline-offset: 1px;
 }
 .note {
@@ -1347,9 +1369,6 @@ select:focus-visible,
   .stage-bottom {
     padding: 15px;
   }
-  .speed-picker label span {
-    min-height: 31px;
-  }
   .note {
     font-size: 10px;
   }
@@ -1423,5 +1442,20 @@ select:focus-visible,
   .draw-star {
     width: 31px;
     height: 31px;
+  }
+}
+@media (max-width: 380px) {
+  .controls {
+    --speed-toggle-width: 44px;
+  }
+  .speed-toggle {
+    padding-inline: 4px;
+  }
+  .speed-toggle > svg {
+    display: none;
+  }
+  .run-actions .generate,
+  .run-actions .skip {
+    padding-inline: 6px;
   }
 }

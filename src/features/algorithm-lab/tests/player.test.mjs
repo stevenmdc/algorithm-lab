@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { createPlayer, playbackSpeeds } from "../player.ts";
+import { createPlayer, defaultPlaybackSpeed, playbackSpeeds } from "../player.ts";
 import { divideConquer } from "../algorithms/divide-conquer.ts";
 
 const run = () => divideConquer(() => 0);
@@ -65,9 +65,9 @@ test("RNG failure is recoverable", () => {
 test("playback rates scale the full timeline", (t) => {
   t.mock.timers.enable({ apis: ["setTimeout", "Date"], now: 0 });
   t.mock.method(performance, "now", () => Date.now());
-  const player = createPlayer();
   for (const rate of playbackSpeeds) {
-    player.setSpeed(rate);
+    const player = createPlayer();
+    if (rate !== defaultPlaybackSpeed) player.setSpeed(rate);
     player.start(run, false);
     t.mock.timers.tick(4500 / rate - 1);
     assert.equal(player.getSnapshot().status, "running");
@@ -92,9 +92,9 @@ test("changing speed mid-run preserves progress and the original trace", (t) => 
   t.mock.timers.tick(2000);
   const before = player.getSnapshot();
   assert.ok(before.progress > 0);
-  player.setSpeed(4);
+  player.setSpeed(0.25);
   assert.equal(player.getSnapshot(), before);
-  t.mock.timers.tick(874);
+  t.mock.timers.tick(13999);
   assert.equal(player.getSnapshot().status, "running");
   t.mock.timers.tick(2);
   assert.equal(player.getSnapshot().status, "completed");

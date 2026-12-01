@@ -33,7 +33,7 @@ Contrainte mathématique : 5 numéros distincts de 1 à 50, 2 étoiles distincte
 │                                                             │
 │                                                             │
 │   Progression           [ Générer ]        RÉSULTAT · 0/7  │
-│   ━━━━━━━━━─────    ×0,5  ×1  ×2  ×4      [--][--][--]…    │
+│   ━━━━━━━━━─────    ×0,25  ×0,5  ×1  ×2  [--][--][--]…    │
 └─────────────────────────────────────────────────────────────┘
           Sélection aléatoire, sans avantage prédictif.
 ```
@@ -73,7 +73,7 @@ Privilégier les tokens CSS/Tailwind plutôt que des couleurs dispersées. Pas d
 
 Pendant le calcul, « Arrêter » et « Passer » remplacent le bouton « Générer une grille ». Changer de méthode annule la lecture et réinitialise la simulation. « Passer » révèle immédiatement le résultat de la trace en cours.
 
-La lecture dure environ 4,5 s à ×1, la vitesse par défaut. Les réglages ×0,5, ×2 et ×4 donnent environ 9 s, 2,25 s et 1,13 s. Un changement de vitesse conserve la position de lecture et le tirage en cours. La préférence de mouvement réduit raccourcit la lecture et supprime les transferts spatiaux.
+La lecture dure environ 9 s à ×0,5, la vitesse par défaut. Les réglages ×0,25, ×1 et ×2 donnent environ 18 s, 4,5 s et 2,25 s. Un changement de vitesse conserve la position de lecture et le tirage en cours. La préférence de mouvement réduit raccourcit la lecture et supprime les transferts spatiaux.
 
 ### Comparer la grille aux tirages passés
 
@@ -388,7 +388,7 @@ Le lecteur expose `start(makeTrace, reduced)`, `setSpeed(speed)`, `cancel()`, `s
 ### Fonctionnels
 
 - [x] Le menu donne accès aux huit visualisations et fonctionne au clavier. L’état reste à droite sur ordinateur et mobile.
-- [x] Le bouton de génération se trouve entre la progression et les résultats. Les vitesses ×0,5, ×1, ×2 et ×4 sont accessibles sous le bouton.
+- [x] Le bouton de génération se trouve entre la progression et les résultats. Le sélecteur propose les vitesses ×0,25, ×0,5, ×1 et ×2.
 - [x] Une exécution valide affiche exactement 5 numéros uniques dans [1, 50] et 2 étoiles uniques dans [1, 12].
 - [x] Les 7 événements de sélection correspondent au résultat affiché, dans les mêmes pools et emplacements.
 - [x] Le panneau est en bas à droite sur desktop ; les numéros apparaissent progressivement.

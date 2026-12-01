@@ -30,5 +30,37 @@
       3,
       12
     ]
+  },
+  {
+    "id": "70551a1e-dce6-4622-bc33-74e940b9f210",
+    "generatedAt": "2026-12-01T17:16:50.381Z",
+    "method": "fisher-yates",
+    "numbers": [
+      15,
+      30,
+      29,
+      38,
+      27
+    ],
+    "stars": [
+      9,
+      3
+    ]
+  },
+  {
+    "id": "f17555d1-88af-4dc5-923b-9db0658a34c0",
+    "generatedAt": "2026-12-01T17:19:40.710Z",
+    "method": "monte-carlo",
+    "numbers": [
+      13,
+      46,
+      19,
+      37,
+      45
+    ],
+    "stars": [
+      11,
+      4
+    ]
   }
 ]

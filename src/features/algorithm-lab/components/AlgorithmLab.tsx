@@ -24,6 +24,7 @@ import { type MethodId } from "../algorithms/types";
 import type { HistoricalDraw } from "../history";
 import {
   createPlayer,
+  defaultPlaybackSpeed,
   playbackSpeeds,
   type Playback,
   type PlaybackSpeed,
@@ -39,6 +40,10 @@ const statuses = {
   cancelled: "Arrêté",
   error: "Erreur",
 };
+
+function formatSpeed(speed: PlaybackSpeed) {
+  return `×${speed.toString().replace(".", ",")}`;
+}
 
 function stepDescription(state: Playback, method: MethodId) {
   if (state.status === "completed") return "Grille générée";
@@ -69,7 +74,7 @@ export function AlgorithmLab({
   const id = useId();
   const reduced = !!useReducedMotion();
   const [active, setActive] = useState<MethodId>("divide-conquer");
-  const [speed, setSpeed] = useState<PlaybackSpeed>(1);
+  const [speed, setSpeed] = useState<PlaybackSpeed>(defaultPlaybackSpeed);
   const [player] = useState(createPlayer);
   const state = useSyncExternalStore(
     player.subscribe,
@@ -198,6 +203,38 @@ export function AlgorithmLab({
                 )}
                 {state.status === "error" && <p className="step">{statusText}</p>}
                 <div className="controls">
+                  <button
+                    type="button"
+                    className="speed-toggle"
+                    popoverTarget={`${id}-speed`}
+                    aria-label={`Vitesse de lecture ${formatSpeed(speed)}`}
+                  >
+                    <Gauge size={15} aria-hidden="true" />
+                    {formatSpeed(speed)}
+                  </button>
+                  <div
+                    className="speed-picker"
+                    id={`${id}-speed`}
+                    popover="auto"
+                    role="group"
+                    aria-label="Choisir la vitesse de lecture"
+                  >
+                    {playbackSpeeds.map((rate) => (
+                      <button
+                        key={rate}
+                        type="button"
+                        aria-pressed={speed === rate}
+                        popoverTarget={`${id}-speed`}
+                        popoverTargetAction="hide"
+                        onClick={() => {
+                          setSpeed(rate);
+                          player.setSpeed(rate);
+                        }}
+                      >
+                        {formatSpeed(rate)}
+                      </button>
+                    ))}
+                  </div>
                   <div className="run-actions">
                     {running ? (
                       <>
@@ -227,25 +264,6 @@ export function AlgorithmLab({
                       </button>
                     )}
                   </div>
-                  <fieldset className="speed-picker">
-                    <legend className="sr-only">Vitesse de lecture</legend>
-                    <Gauge size={15} aria-hidden="true" />
-                    {playbackSpeeds.map((rate) => (
-                      <label key={rate}>
-                        <input
-                          className="sr-only"
-                          type="radio"
-                          name={`${id}-speed`}
-                          checked={speed === rate}
-                          onChange={() => {
-                            setSpeed(rate);
-                            player.setSpeed(rate);
-                          }}
-                        />
-                        <span>×{rate === 0.5 ? "0,5" : rate}</span>
-                      </label>
-                    ))}
-                  </fieldset>
                 </div>
                 {complete && (
                   <ResultDetails
