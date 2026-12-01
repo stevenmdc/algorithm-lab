@@ -7,7 +7,6 @@ import { format } from "./format";
 
 export type VisualizerProps = {
   state: Playback;
-  id: string;
   reduced: boolean;
   speed: PlaybackSpeed;
 };

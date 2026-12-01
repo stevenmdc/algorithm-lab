@@ -1,6 +1,39 @@
-import type { Draw } from "./algorithms/types.ts";
+import { phases, pools, type Draw } from "./algorithms/types.ts";
 
 export type HistoricalDraw = Draw & { readonly date: string };
+
+export function summarizeFrequencies(history: readonly HistoricalDraw[]) {
+  let firstDate = history[0]?.date ?? "";
+  let lastDate = firstDate;
+  const counts = {
+    numbers: pools.numbers.map(() => 0),
+    stars: pools.stars.map(() => 0),
+  };
+
+  for (const draw of history) {
+    if (draw.date < firstDate) firstDate = draw.date;
+    if (draw.date > lastDate) lastDate = draw.date;
+    for (const pool of phases) {
+      for (const value of draw[pool]) {
+        counts[pool][value - 1]++;
+      }
+    }
+  }
+
+  function rank(frequencies: number[]) {
+    return frequencies
+      .map((count, index) => ({ value: index + 1, count }))
+      .sort((a, b) => b.count - a.count || a.value - b.value);
+  }
+
+  return {
+    firstDate,
+    lastDate,
+    total: history.length,
+    numbers: rank(counts.numbers),
+    stars: rank(counts.stars),
+  };
+}
 
 // Rows index the number of matching numbers, columns the matching stars.
 // EuroMillions regulation, section 4.2.3.3.

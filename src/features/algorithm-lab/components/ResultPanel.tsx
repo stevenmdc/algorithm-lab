@@ -1,87 +1,87 @@
-import { Check, Clipboard, Crosshair, Star } from "lucide-react";
-import { animate } from "motion/react";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { phases, quotas, type MethodId, type PoolKind } from "../algorithms/types";
-import type { Playback, PlaybackSpeed } from "../player";
+import { Check, Clipboard, Crosshair } from "lucide-react";
+import { motion } from "motion/react";
+import { useEffect, useRef, useState } from "react";
+import { phases, type Draw, type MethodId } from "../algorithms/types";
 import type { HistoricalDraw } from "../history";
 import { format } from "./format";
 import { HistoryComparison } from "./HistoryComparison";
 
-function ResultValue({
-  value,
-  source,
-  fly,
-  speed,
+export function ResultGrid({
+  grid,
+  animateValues,
 }: {
-  value: number;
-  source: string;
-  fly: boolean;
-  speed: PlaybackSpeed;
+  grid: Draw;
+  animateValues: boolean;
 }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const flight = useRef<ReturnType<typeof animate> | null>(null);
-  useLayoutEffect(() => {
-    const element = ref.current;
-    const origin = document.getElementById(source)?.getBoundingClientRect();
-    if (!fly || !element || !origin?.width || !origin.height) return;
-    const target = element.getBoundingClientRect();
-    const x = origin.left + origin.width / 2 - target.left - target.width / 2;
-    const y = origin.top + origin.height / 2 - target.top - target.height / 2;
-    const animation = animate(
-      element,
-      { x: [x, 0], y: [y, 0], scale: [0.86, 1] },
-      { duration: 0.245, ease: [0.25, 0.7, 0.28, 1] },
-    );
-    flight.current = animation;
-    const finish = () => {
-      animation.complete();
-    };
-    window.addEventListener("resize", finish);
-    return () => {
-      window.removeEventListener("resize", finish);
-      animation.cancel();
-      flight.current = null;
-    };
-  }, [source, fly]);
-  useLayoutEffect(() => {
-    if (flight.current) flight.current.speed = speed;
-  }, [source, fly, speed]);
   return (
-    <span className="result-value" ref={ref}>
-      {format(value)}
-    </span>
+    <div className="result-grid">
+      <div className="result-title">
+        <span>
+          <Crosshair size={14} /> Grille extraite
+        </span>
+      </div>
+      <div className="result-line">
+        {phases.map((pool) => (
+          <div
+            className={`slots ${pool}`}
+            key={pool}
+            role="group"
+            aria-label={pool === "stars" ? "Étoiles" : "Numéros"}
+          >
+            {grid[pool].map((value, index) => {
+              const position = index + (pool === "stars" ? grid.numbers.length : 0);
+              const delay = position * 0.095;
+              return (
+                <motion.span
+                  className="result-value"
+                  key={value}
+                  initial={animateValues ? { opacity: 0, scale: 0.55 } : false}
+                  animate={
+                    animateValues ? { opacity: 1, scale: [0.55, 1.14, 1] } : undefined
+                  }
+                  transition={{
+                    opacity: { delay, duration: 0.12 },
+                    scale: {
+                      delay,
+                      duration: 0.3,
+                      times: [0, 0.58, 1],
+                      ease: ["easeOut", "easeInOut"],
+                    },
+                  }}
+                >
+                  {format(value)}
+                </motion.span>
+              );
+            })}
+          </div>
+        ))}
+      </div>
+    </div>
   );
 }
 
-export function ResultPanel({
+export function ResultDetails({
   method,
   history,
-  state,
-  id,
-  reduced,
-  speed,
+  grid,
+  onSaved,
 }: {
   method: MethodId;
   history: readonly HistoricalDraw[];
-  state: Playback;
-  id: string;
-  reduced: boolean;
-  speed: PlaybackSpeed;
+  grid: Draw;
+  onSaved: () => void;
 }) {
   const [copied, setCopied] = useState("");
   const [saveStatus, setSaveStatus] = useState<"saving" | "saved" | "error">("saving");
   const [saveAttempt, setSaveAttempt] = useState(0);
   const resultId = useRef<string>(null);
-  const complete = state.status === "completed";
-  const total = state.result.numbers.length + state.result.stars.length;
 
   useEffect(() => {
-    if (!complete) return;
     let current = true;
     async function save() {
       try {
         resultId.current ??= crypto.randomUUID();
-        const { numbers, stars } = state.result;
+        const { numbers, stars } = grid;
         const response = await fetch("/api/results", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -89,6 +89,7 @@ export function ResultPanel({
           keepalive: true,
         });
         if (!response.ok) throw new Error("Could not save result");
+        onSaved();
         if (current) setSaveStatus("saved");
       } catch {
         if (current) setSaveStatus("error");
@@ -96,82 +97,40 @@ export function ResultPanel({
     }
     void save();
     return () => { current = false; };
-  }, [complete, method, state.result, saveAttempt]);
+  }, [method, grid, saveAttempt, onSaved]);
 
   async function copy() {
     try {
       await navigator.clipboard.writeText(
-        `${state.result.numbers.map(format).join(" ")}  ★ ${state.result.stars.map(format).join(" ")}`,
+        `${grid.numbers.map(format).join(" ")}  ★ ${grid.stars.map(format).join(" ")}`,
       );
       setCopied("Grille copiée");
     } catch {
       setCopied("Copie indisponible");
     }
   }
-  function slots(pool: PoolKind) {
-    return (
-      <div
-        className={`slots ${pool}`}
-        aria-label={pool === "stars" ? "Étoiles" : "Numéros"}
-      >
-        {Array.from({ length: quotas[pool] }, (_, i) => {
-          const value = state.result[pool][i];
-          return (
-            <div className="slot" key={i}>
-              {value !== undefined ? (
-                <ResultValue
-                  value={value}
-                  source={`${id}-${pool}-${value}`}
-                  fly={!reduced && !complete}
-                  speed={speed}
-                />
-              ) : (
-                <span aria-hidden="true">
-                  {pool === "stars" ? <Star size={15} /> : "–"}
-                </span>
-              )}
-            </div>
-          );
-        })}
-      </div>
-    );
-  }
+
   return (
-    <div className="results">
-      <div className="result-title">
-        <span>
-          <Crosshair size={14} /> Grille extraite
+    <div className="result-details">
+      <div className="result-actions">
+        <span className="history-muted" role="status">
+          {saveStatus === "saving" ? "Enregistrement…" :
+            saveStatus === "saved" ? "Grille enregistrée" : "Échec de l’enregistrement"}
         </span>
-        <small>{total} / 7</small>
+        {saveStatus === "error" && (
+          <button type="button" className="copy" onClick={() => {
+            setSaveStatus("saving");
+            setSaveAttempt((attempt) => attempt + 1);
+          }}>
+            Réessayer
+          </button>
+        )}
+        <button type="button" className="copy" onClick={copy} aria-label="Copier la grille">
+          {copied === "Grille copiée" ? <Check /> : <Clipboard />}
+          {copied || "Copier"}
+        </button>
       </div>
-      <div className="result-line">
-        {slots(phases[0])}
-        <i />
-        {slots(phases[1])}
-      </div>
-      {complete && (
-        <>
-          <div className="result-actions">
-            <span className="history-muted" role="status">
-              {saveStatus === "saving" ? "Enregistrement…" :
-                saveStatus === "saved" ? "Grille enregistrée" : "Échec de l’enregistrement"}
-            </span>
-            {saveStatus === "error" && (
-              <button type="button" className="copy" onClick={() => {
-                setSaveStatus("saving");
-                setSaveAttempt((attempt) => attempt + 1);
-              }}>
-                Réessayer
-              </button>
-            )}
-            <button type="button" className="copy" onClick={copy} aria-label="Copier la grille">
-              {copied === "Grille copiée" ? <Check /> : <Clipboard />}
-              {copied || "Copier"}
-            </button>
-          </div>
-          <HistoryComparison grid={state.result} history={history} />
-        </>
-      )}
+      <HistoryComparison grid={grid} history={history} />
       <span className="sr-only" role="status">
         {copied}
       </span>

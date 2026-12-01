@@ -14,5 +14,21 @@
       2,
       9
     ]
+  },
+  {
+    "id": "cf89d4ff-7e74-454b-8663-10a7bdb56d6a",
+    "generatedAt": "2026-12-01T16:39:06.459Z",
+    "method": "divide-conquer",
+    "numbers": [
+      10,
+      48,
+      47,
+      34,
+      49
+    ],
+    "stars": [
+      3,
+      12
+    ]
   }
 ]

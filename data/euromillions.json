@@ -12543,5 +12543,22 @@
     ],
     "deadlineDate": "2027-02-23",
     "cycleDrawNumber": 4
+  },
+  {
+    "drawId": "26095",
+    "date": "2026-11-27",
+    "day": "FRIDAY",
+    "numbers": [
+      12,
+      17,
+      26,
+      34,
+      38
+    ],
+    "stars": [
+      5,
+      9
+    ],
+    "deadlineDate": "2027-02-26"
   }
 ]

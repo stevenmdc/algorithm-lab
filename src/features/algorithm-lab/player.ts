@@ -23,6 +23,7 @@ export type Playback = {
   result: Draw;
   progress: number;
   session: number;
+  skipped?: true;
 };
 
 function initial(session: number): Playback {
@@ -180,7 +181,7 @@ export function createPlayer() {
       if (!trace) return;
       const run = trace;
       invalidate();
-      publish(run.events.reduce(apply, initial(session)));
+      publish({ ...run.events.reduce(apply, initial(session)), skipped: true });
     },
   };
 }

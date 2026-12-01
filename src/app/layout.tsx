@@ -13,7 +13,20 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fr" className={mono.variable}>
+    <html lang="fr" className={mono.variable} suppressHydrationWarning>
+      <head>
+        {/* Apply the saved theme before the first paint. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try {
+              const theme = localStorage.getItem('algorithm-lab-theme');
+              if (theme === 'light' || theme === 'dark') {
+                document.documentElement.dataset.theme = theme;
+              }
+            } catch {}`,
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );

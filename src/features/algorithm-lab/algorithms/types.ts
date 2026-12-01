@@ -13,6 +13,11 @@ export type Draw = {
   readonly numbers: readonly number[];
   readonly stars: readonly number[];
 };
+export type SavedGrid = Draw & {
+  readonly id: string;
+  readonly generatedAt: string;
+  readonly method: string;
+};
 export type Split = {
   left: readonly number[];
   right: readonly number[];

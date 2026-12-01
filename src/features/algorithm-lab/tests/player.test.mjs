@@ -21,6 +21,7 @@ test("skip replays the same trace and invalidates pending callbacks", (t) => {
   assert.deepEqual(final.result, trace.result);
   assert.equal(final.status, "completed");
   assert.equal(final.progress, 100);
+  assert.equal(final.skipped, true);
   t.mock.timers.tick(10000);
   assert.equal(player.getSnapshot(), final);
   assert.equal(calls, 1);
@@ -72,6 +73,7 @@ test("playback rates scale the full timeline", (t) => {
     assert.equal(player.getSnapshot().status, "running");
     t.mock.timers.tick(2);
     assert.equal(player.getSnapshot().status, "completed");
+    assert.equal(player.getSnapshot().skipped, undefined);
     assert.deepEqual(player.getSnapshot().result, run().result);
   }
 });

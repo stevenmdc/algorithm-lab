@@ -5,7 +5,6 @@ import {
   ChevronRight,
   Gauge,
   Info,
-  Layers,
   Play,
   SkipForward,
   Square,
@@ -30,7 +29,7 @@ import {
   type PlaybackSpeed,
 } from "../player";
 import { AlgorithmSelect } from "./AlgorithmSelect";
-import { ResultPanel } from "./ResultPanel";
+import { ResultDetails, ResultGrid } from "./ResultPanel";
 import { visualizers } from "./Visualizers";
 
 const statuses = {
@@ -62,8 +61,10 @@ function stepDescription(state: Playback, method: MethodId) {
 
 export function AlgorithmLab({
   history,
+  onGridSaved,
 }: {
   history: readonly HistoricalDraw[];
+  onGridSaved: () => void;
 }) {
   const id = useId();
   const reduced = !!useReducedMotion();
@@ -97,20 +98,6 @@ export function AlgorithmLab({
   return (
     <MotionConfig reducedMotion="user">
       <LayoutGroup id={id}>
-        <header className="masthead">
-          <div className="mast-inner">
-            <div className="brand">
-              <span className="brand-symbol">
-                <Layers aria-hidden="true" />
-              </span>
-              Algorithm Lab
-            </div>
-            <div className="header-meta">
-              <span className="header-dot" /> EuroMillions <i />{" "}
-              <span>5 + 2</span>
-            </div>
-          </div>
-        </header>
         <main className="workspace">
           <div className="stage">
             <div className="stage-bar">
@@ -144,7 +131,6 @@ export function AlgorithmLab({
                   >
                     <Visualizer
                       state={state}
-                      id={id}
                       reduced={reduced}
                       speed={speed}
                     />
@@ -166,33 +152,51 @@ export function AlgorithmLab({
                 </span>
               </div>
               <div className="stage-bottom">
-                <div className="progress-block">
-                  <div className="progress-title">
-                    <span>
-                      <Terminal size={15} /> Progression
-                    </span>
-                    <small>{state.progress} %</small>
-                  </div>
-                  <div
-                    role="progressbar"
-                    aria-label="Progression du calcul"
-                    aria-valuemin={0}
-                    aria-valuemax={100}
-                    aria-valuenow={state.progress}
-                    className="progress-track"
+                {(running || complete) && (
+                  <motion.div
+                    className="progress-block"
+                    initial={reduced ? false : { opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ duration: 0.16 }}
                   >
-                    <i
-                      style={{
-                        transform: `scaleX(${state.progress / 100})`,
-                        transitionDuration: `${0.12 / speed}s`,
-                      }}
-                    />
-                  </div>
-                  <div className="step">
-                    {complete ? <Check /> : <ChevronRight />}
-                    {statusText}
-                  </div>
-                </div>
+                    <div className="progress-title">
+                      <span>
+                        <Terminal size={15} /> Progression
+                      </span>
+                      <small>{state.progress} %</small>
+                    </div>
+                    <div
+                      role="progressbar"
+                      aria-label="Progression du calcul"
+                      aria-valuemin={0}
+                      aria-valuemax={100}
+                      aria-valuenow={state.progress}
+                      className="progress-track"
+                    >
+                      <motion.i
+                        key={state.session}
+                        initial={false}
+                        animate={{ scaleX: state.progress / 100 }}
+                        transition={{
+                          duration: reduced || complete ? 0 : 0.12 / speed,
+                          ease: "easeOut",
+                        }}
+                      />
+                    </div>
+                    <div className="step">
+                      {complete ? <Check /> : <ChevronRight />}
+                      {statusText}
+                    </div>
+                  </motion.div>
+                )}
+                {complete && (
+                  <ResultGrid
+                    key={`grid-${state.session}`}
+                    grid={state.result}
+                    animateValues={!reduced && !state.skipped}
+                  />
+                )}
+                {state.status === "error" && <p className="step">{statusText}</p>}
                 <div className="controls">
                   <div className="run-actions">
                     {running ? (
@@ -243,15 +247,15 @@ export function AlgorithmLab({
                     ))}
                   </fieldset>
                 </div>
-                <ResultPanel
-                  key={state.session}
-                  method={active}
-                  history={history}
-                  state={state}
-                  id={id}
-                  reduced={reduced}
-                  speed={speed}
-                />
+                {complete && (
+                  <ResultDetails
+                    key={`details-${state.session}`}
+                    method={active}
+                    history={history}
+                    grid={state.result}
+                    onSaved={onGridSaved}
+                  />
+                )}
               </div>
             </section>
           </div>

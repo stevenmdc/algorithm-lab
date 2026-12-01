@@ -1,4 +1,4 @@
-import { AlgorithmLab } from "@/features/algorithm-lab/components/AlgorithmLab";
+import { LabTabs } from "@/features/algorithm-lab/components/LabTabs";
 import archive from "../../data/euromillions.json";
 
 export default function Home() {
@@ -7,5 +7,5 @@ export default function Home() {
     numbers,
     stars,
   }));
-  return <AlgorithmLab history={history} />;
+  return <LabTabs history={history} />;
 }

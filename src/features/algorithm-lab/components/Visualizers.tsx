@@ -95,7 +95,6 @@ function PartitionTree({ state, reduced, speed }: Props) {
 
 function NumberPool({
   state,
-  id,
   reduced,
   speed,
   shuffle,
@@ -147,7 +146,6 @@ function NumberPool({
             <motion.span
               layout={shuffle && !reduced ? "position" : false}
               key={state.pool + value}
-              id={`${id}-${state.pool}-${value}`}
               animate={{ x: offset }}
               transition={{
                 duration: reduced ? 0 : (shuffle ? 0.16 : 0.08) / speed,
@@ -209,7 +207,7 @@ function ShuffleVisualizer(props: Props) {
 
 const occurrences = new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 1 });
 
-function MonteVisualizer({ state, id, reduced, speed }: Props) {
+function MonteVisualizer({ state, reduced, speed }: Props) {
   const counts =
     state.pool === "numbers"
       ? state.batch?.numberCounts
@@ -242,7 +240,6 @@ function MonteVisualizer({ state, id, reduced, speed }: Props) {
           {pools[state.pool].map((value, i) => (
             <div className="bar-track" key={value}>
               <motion.div
-                id={`${id}-${state.pool}-${value}`}
                 title={`${format(value)} · ${counts?.[i] ?? 0} occurrences`}
                 className={`bar ${state.result[state.pool].includes(value) ? "extracted" : state.focus.includes(value) ? "focused" : ""}`}
                 initial={false}
