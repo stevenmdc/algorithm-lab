@@ -17,7 +17,7 @@ import {
   motion,
   useReducedMotion,
 } from "motion/react";
-import { useEffect, useId, useState, useSyncExternalStore } from "react";
+import { useEffect, useId, useMemo, useState, useSyncExternalStore } from "react";
 import { cryptoRandom } from "../algorithms/random";
 import { methods } from "../algorithms/registry";
 import { type MethodId } from "../algorithms/types";
@@ -30,6 +30,7 @@ import {
   type PlaybackSpeed,
 } from "../player";
 import { AlgorithmSelect } from "./AlgorithmSelect";
+import { sortValues } from "./format";
 import { ResultDetails, ResultGrid } from "./ResultPanel";
 import { visualizers } from "./Visualizers";
 
@@ -86,14 +87,19 @@ export function AlgorithmLab({
   const Visualizer = visualizers[active];
   const running = state.status === "running";
   const complete = state.status === "completed";
+  const result = complete ? state.result : null;
+  const grid = useMemo(() => result && {
+    numbers: sortValues(result.numbers),
+    stars: sortValues(result.stars),
+  }, [result]);
   const statusText = stepDescription(state, active);
   function select(next: MethodId) {
     if (next === active) return;
     player.reset();
     setActive(next);
   }
-  const announcement = complete
-    ? `Grille générée. Numéros ${state.result.numbers.join(", ")}. Étoiles ${state.result.stars.join(", ")}.`
+  const announcement = grid
+    ? `Grille générée. Numéros ${grid.numbers.join(", ")}. Étoiles ${grid.stars.join(", ")}.`
     : running
       ? state.pool === "stars"
         ? "Extraction des étoiles"
@@ -194,10 +200,10 @@ export function AlgorithmLab({
                     </div>
                   </motion.div>
                 )}
-                {complete && (
+                {grid && (
                   <ResultGrid
                     key={`grid-${state.session}`}
-                    grid={state.result}
+                    grid={grid}
                     animateValues={!reduced && !state.skipped}
                   />
                 )}
@@ -265,12 +271,12 @@ export function AlgorithmLab({
                     )}
                   </div>
                 </div>
-                {complete && (
+                {grid && (
                   <ResultDetails
                     key={`details-${state.session}`}
                     method={active}
                     history={history}
-                    grid={state.result}
+                    grid={grid}
                     onSaved={onGridSaved}
                   />
                 )}

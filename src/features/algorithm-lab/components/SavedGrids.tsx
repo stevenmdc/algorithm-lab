@@ -58,7 +58,7 @@ export function SavedGrids({ revision }: { revision: number }) {
       )}
       {archive.status === "ready" && (
         archive.grids.length === 0 ? (
-          <p>Aucune grille enregistrée. Génère une grille dans le laboratoire pour la retrouver ici.</p>
+          <p>Aucune grille enregistrée. Génère une grille dans le Lab' pour la retrouver ici.</p>
         ) : (
           <ol className="draw-list" role="list" aria-label="Grilles enregistrées">
             {archive.grids.map((grid) => (

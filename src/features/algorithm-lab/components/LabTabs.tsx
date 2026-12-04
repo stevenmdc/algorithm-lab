@@ -10,7 +10,7 @@ import { ThemeToggle } from "./ThemeToggle";
 import { Trends } from "./Trends";
 
 const tabs = [
-  { id: "lab", label: "Laboratoire" },
+  { id: "lab", label: "Lab'" },
   { id: "results", label: "Résultats" },
   { id: "trends", label: "Tendance" },
   { id: "saved", label: "Grilles générées" },

@@ -1,5 +1,5 @@
 import { phases, type Draw } from "../algorithms/types";
-import { format } from "./format";
+import { format, sortValues } from "./format";
 
 export function DrawValues({ draw }: { draw: Draw }) {
   return (
@@ -9,7 +9,7 @@ export function DrawValues({ draw }: { draw: Draw }) {
           <span className="sr-only">
             {pool === "numbers" ? "Numéros" : "Étoiles"}
           </span>
-          {draw[pool].map((value) => (
+          {sortValues(draw[pool]).map((value) => (
             <span
               className={pool === "numbers" ? "draw-number" : "draw-star"}
               key={value}

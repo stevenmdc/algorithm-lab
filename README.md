@@ -1,10 +1,10 @@
 # Algorithm Lab
 
-Ce laboratoire interactif permet de suivre la construction d’une grille EuroMillions, de la première partition ou simulation jusqu’à l’extraction des cinq numéros et des deux étoiles.
+Ce Lab' interactif permet de suivre la construction d’une grille EuroMillions, de la première partition ou simulation jusqu’à l’extraction des cinq numéros et des deux étoiles.
 
 ## Lancer le projet
 
-Avec Node.js 24 et npm, exécuter `npm ci`, puis `npm run dev`. Le laboratoire est accessible sur la [page d’accueil locale](http://localhost:3000).
+Avec Node.js 24 et npm, exécuter `npm ci`, puis `npm run dev`. Le Lab' est accessible sur la [page d’accueil locale](http://localhost:3000).
 
 ## Explorer les méthodes
 

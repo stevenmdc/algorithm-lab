@@ -62,5 +62,69 @@
       11,
       4
     ]
+  },
+  {
+    "id": "c1bb0930-6a1a-4dfc-97bf-a5b7065a9029",
+    "generatedAt": "2026-12-04T14:19:45.103Z",
+    "method": "fisher-yates",
+    "numbers": [
+      10,
+      18,
+      14,
+      24,
+      45
+    ],
+    "stars": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "364c1e3d-73f1-4570-b8e4-2b31b426af68",
+    "generatedAt": "2026-12-04T14:24:19.642Z",
+    "method": "monte-carlo",
+    "numbers": [
+      41,
+      32,
+      49,
+      28,
+      40
+    ],
+    "stars": [
+      5,
+      1
+    ]
+  },
+  {
+    "id": "9fc80ed8-6c8c-4c48-9746-3a89970863bf",
+    "generatedAt": "2026-12-04T14:27:28.579Z",
+    "method": "reservoir",
+    "numbers": [
+      1,
+      18,
+      20,
+      30,
+      37
+    ],
+    "stars": [
+      2,
+      12
+    ]
+  },
+  {
+    "id": "616be80c-74f1-457c-ab40-f9cc49fb78fa",
+    "generatedAt": "2026-12-04T14:32:35.913Z",
+    "method": "random-walk",
+    "numbers": [
+      19,
+      24,
+      30,
+      38,
+      47
+    ],
+    "stars": [
+      4,
+      11
+    ]
   }
 ]

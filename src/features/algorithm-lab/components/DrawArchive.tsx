@@ -14,13 +14,7 @@ const dateFormat = new Intl.DateTimeFormat("fr-FR", {
 
 function NextDraw({ lastDraw }: { lastDraw?: string }) {
   const [date, setDate] = useState(() => nextDrawDate(new Date(), lastDraw));
-  const [grid] = useState(() => {
-    const { numbers, stars } = quickselect(cryptoRandom()).result;
-    return {
-      numbers: [...numbers].sort((a, b) => a - b),
-      stars: [...stars].sort((a, b) => a - b),
-    };
-  });
+  const [grid] = useState(() => quickselect(cryptoRandom()).result);
 
   useEffect(() => {
     const refresh = () => setDate(nextDrawDate(new Date(), lastDraw));
